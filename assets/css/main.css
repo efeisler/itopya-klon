@@ -1,0 +1,101 @@
+/* Global tasarım değişkenleri: renkleri hedef siteyle karşılaştırıp buradan ayarla. */
+:root {
+  --c-primary: #ff6a00;
+  --c-primary-dark: #e05d00;
+  --c-dark: #1b1f3b;
+  --c-dark-2: #252a4d;
+  --c-text: #222;
+  --c-muted: #6b7280;
+  --c-border: #e5e7eb;
+  --c-bg: #f4f5f7;
+  --c-white: #fff;
+  --c-success: #16a34a;
+  --c-danger: #dc2626;
+  --c-warning: #f59e0b;
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15);
+
+  --container: 1280px;
+  --font: 'Open Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  /* Kırılım noktaları (CSS değişkeni media query içinde kullanılamaz, referans içindir):
+     mobil < 768px, tablet 768–1023px, masaüstü >= 1024px */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--c-text);
+  background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.card {
+  background: var(--c-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Sayfa geçişi (nuxt.config > app.pageTransition) */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.15s ease;
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}

@@ -1,0 +1,4 @@
+{
+  // Nuxt'un ürettiği tsconfig'i genişletir; strict mod Nuxt tarafında typescript.strict ile açılır.
+  "extends": "./.nuxt/tsconfig.json"
+}
