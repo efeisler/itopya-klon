@@ -54,6 +54,8 @@ Ajan her oturumda önce bu dosyayı okur.
 - Tek seferde devasa commit — her özellik ayrı, anlamlı commit.
 - Çalıştırılıp test edilmemiş kodu commit etmek.
 - Var olmayan paket/API uydurmak; emin olunmayan API için belgeye bakılır.
+- `firebase/*` paketlerini statik import etmek (`import type` hariç). SDK `useFirebase().load()`, `loadFirestore()` ve `loadFirebaseAuth()` ile ihtiyaç anında yüklenir; aksi hâlde giriş paketi ~600 KB büyür.
+- `nuxt build` ve `nuxt generate` başarısız olacak değişiklik bırakmak; ikisi de commit öncesi denenir.
 
 ## Bileşen haritası
 Yeni bileşen/store eklendiğinde `docs/BILESEN-HARITASI.md` güncellenir (hangi sayfa ve layout'ta kullanıldığı). Bu dosya video sunumu ve sözlü savunma için kullanılır.
