@@ -281,6 +281,7 @@ for (const p of products) {
     group: 'Model',
     label: s.name.replace(/^\S+\s/, '').split(' ').slice(0, 4).join(' '),
     productId: s.id,
+    slug: s.slug,
     priceDiff: s.price - p.price
   }))
 }

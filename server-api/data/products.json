@@ -35,18 +35,21 @@
         "group": "Model",
         "label": "Ryzen 7 7800X3D 4.2GHz",
         "productId": 1002,
+        "slug": "amd-ryzen-7-7800x3d-4-2ghz-8-cekirdek-am5-islemci",
         "priceDiff": 10600
       },
       {
         "group": "Model",
         "label": "Ryzen 7 9700X 3.8GHz",
         "productId": 1003,
+        "slug": "amd-ryzen-7-9700x-3-8ghz-8-cekirdek-am5-islemci",
         "priceDiff": 7400
       },
       {
         "group": "Model",
         "label": "Ryzen 9 9950X 4.3GHz",
         "productId": 1004,
+        "slug": "amd-ryzen-9-9950x-4-3ghz-16-cekirdek-am5-islemci",
         "priceDiff": 20100
       }
     ],
@@ -90,18 +93,21 @@
         "group": "Model",
         "label": "Ryzen 5 7500F 3.7GHz",
         "productId": 1001,
+        "slug": "amd-ryzen-5-7500f-3-7ghz-6-cekirdek-am5-islemci",
         "priceDiff": -10600
       },
       {
         "group": "Model",
         "label": "Ryzen 7 9700X 3.8GHz",
         "productId": 1003,
+        "slug": "amd-ryzen-7-9700x-3-8ghz-8-cekirdek-am5-islemci",
         "priceDiff": -3200
       },
       {
         "group": "Model",
         "label": "Ryzen 9 9950X 4.3GHz",
         "productId": 1004,
+        "slug": "amd-ryzen-9-9950x-4-3ghz-16-cekirdek-am5-islemci",
         "priceDiff": 9500
       }
     ],
@@ -144,18 +150,21 @@
         "group": "Model",
         "label": "Ryzen 5 7500F 3.7GHz",
         "productId": 1001,
+        "slug": "amd-ryzen-5-7500f-3-7ghz-6-cekirdek-am5-islemci",
         "priceDiff": -7400
       },
       {
         "group": "Model",
         "label": "Ryzen 7 7800X3D 4.2GHz",
         "productId": 1002,
+        "slug": "amd-ryzen-7-7800x3d-4-2ghz-8-cekirdek-am5-islemci",
         "priceDiff": 3200
       },
       {
         "group": "Model",
         "label": "Ryzen 9 9950X 4.3GHz",
         "productId": 1004,
+        "slug": "amd-ryzen-9-9950x-4-3ghz-16-cekirdek-am5-islemci",
         "priceDiff": 12700
       }
     ],
@@ -198,18 +207,21 @@
         "group": "Model",
         "label": "Ryzen 5 7500F 3.7GHz",
         "productId": 1001,
+        "slug": "amd-ryzen-5-7500f-3-7ghz-6-cekirdek-am5-islemci",
         "priceDiff": -20100
       },
       {
         "group": "Model",
         "label": "Ryzen 7 7800X3D 4.2GHz",
         "productId": 1002,
+        "slug": "amd-ryzen-7-7800x3d-4-2ghz-8-cekirdek-am5-islemci",
         "priceDiff": -9500
       },
       {
         "group": "Model",
         "label": "Ryzen 7 9700X 3.8GHz",
         "productId": 1003,
+        "slug": "amd-ryzen-7-9700x-3-8ghz-8-cekirdek-am5-islemci",
         "priceDiff": -12700
       }
     ],
@@ -253,18 +265,21 @@
         "group": "Model",
         "label": "Ryzen 5 7500F 3.7GHz",
         "productId": 1001,
+        "slug": "amd-ryzen-5-7500f-3-7ghz-6-cekirdek-am5-islemci",
         "priceDiff": 2100
       },
       {
         "group": "Model",
         "label": "Ryzen 7 7800X3D 4.2GHz",
         "productId": 1002,
+        "slug": "amd-ryzen-7-7800x3d-4-2ghz-8-cekirdek-am5-islemci",
         "priceDiff": 12700
       },
       {
         "group": "Model",
         "label": "Ryzen 7 9700X 3.8GHz",
         "productId": 1003,
+        "slug": "amd-ryzen-7-9700x-3-8ghz-8-cekirdek-am5-islemci",
         "priceDiff": 9500
       }
     ],
@@ -308,12 +323,14 @@
         "group": "Model",
         "label": "Core Ultra 7 265K",
         "productId": 1007,
+        "slug": "intel-core-ultra-7-265k-3-9ghz-20-cekirdek-lga1851-islemci",
         "priceDiff": 7500
       },
       {
         "group": "Model",
         "label": "Core i5-14400F 2.5GHz 10",
         "productId": 1008,
+        "slug": "intel-core-i5-14400f-2-5ghz-10-cekirdek-lga1700-islemci",
         "priceDiff": -1200
       }
     ],
@@ -357,12 +374,14 @@
         "group": "Model",
         "label": "Core Ultra 5 225F",
         "productId": 1006,
+        "slug": "intel-core-ultra-5-225f-3-3ghz-10-cekirdek-lga1851-islemci",
         "priceDiff": -7500
       },
       {
         "group": "Model",
         "label": "Core i5-14400F 2.5GHz 10",
         "productId": 1008,
+        "slug": "intel-core-i5-14400f-2-5ghz-10-cekirdek-lga1700-islemci",
         "priceDiff": -8700
       }
     ],
@@ -404,12 +423,14 @@
         "group": "Model",
         "label": "Core Ultra 5 225F",
         "productId": 1006,
+        "slug": "intel-core-ultra-5-225f-3-3ghz-10-cekirdek-lga1851-islemci",
         "priceDiff": 1200
       },
       {
         "group": "Model",
         "label": "Core Ultra 7 265K",
         "productId": 1007,
+        "slug": "intel-core-ultra-7-265k-3-9ghz-20-cekirdek-lga1851-islemci",
         "priceDiff": 8700
       }
     ],
@@ -453,12 +474,14 @@
         "group": "Model",
         "label": "PRO B760M-P DDR4 LGA1700",
         "productId": 1012,
+        "slug": "msi-pro-b760m-p-ddr4-lga1700-matx-anakart",
         "priceDiff": -5000
       },
       {
         "group": "Model",
         "label": "B550 GAMING GEN3 DDR4",
         "productId": 1015,
+        "slug": "msi-b550-gaming-gen3-ddr4-am4-atx-anakart",
         "priceDiff": -5500
       }
     ],
@@ -502,6 +525,7 @@
         "group": "Model",
         "label": "PRIME B860M-A WIFI DDR5",
         "productId": 1013,
+        "slug": "asus-prime-b860m-a-wifi-ddr5-lga1851-matx-anakart",
         "priceDiff": -1700
       }
     ],
@@ -547,6 +571,7 @@
         "group": "Model",
         "label": "Z890 AORUS ELITE WIFI7",
         "productId": 1014,
+        "slug": "gigabyte-z890-aorus-elite-wifi7-ddr5-lga1851-atx-anakart",
         "priceDiff": -500
       }
     ],
@@ -588,12 +613,14 @@
         "group": "Model",
         "label": "MAG B650 TOMAHAWK WIFI",
         "productId": 1009,
+        "slug": "msi-mag-b650-tomahawk-wifi-ddr5-am5-atx-anakart",
         "priceDiff": 5000
       },
       {
         "group": "Model",
         "label": "B550 GAMING GEN3 DDR4",
         "productId": 1015,
+        "slug": "msi-b550-gaming-gen3-ddr4-am4-atx-anakart",
         "priceDiff": -500
       }
     ],
@@ -636,6 +663,7 @@
         "group": "Model",
         "label": "TUF GAMING B650-PLUS WIFI",
         "productId": 1010,
+        "slug": "asus-tuf-gaming-b650-plus-wifi-ddr5-am5-atx-anakart",
         "priceDiff": 1700
       }
     ],
@@ -678,6 +706,7 @@
         "group": "Model",
         "label": "X870 AORUS ELITE WIFI7",
         "productId": 1011,
+        "slug": "gigabyte-x870-aorus-elite-wifi7-ddr5-am5-atx-anakart",
         "priceDiff": 500
       }
     ],
@@ -719,12 +748,14 @@
         "group": "Model",
         "label": "MAG B650 TOMAHAWK WIFI",
         "productId": 1009,
+        "slug": "msi-mag-b650-tomahawk-wifi-ddr5-am5-atx-anakart",
         "priceDiff": 5500
       },
       {
         "group": "Model",
         "label": "PRO B760M-P DDR4 LGA1700",
         "productId": 1012,
+        "slug": "msi-pro-b760m-p-ddr4-lga1700-matx-anakart",
         "priceDiff": 500
       }
     ],
@@ -769,6 +800,7 @@
         "group": "Model",
         "label": "GeForce RTX 5080 GAMING",
         "productId": 1019,
+        "slug": "msi-geforce-rtx-5080-gaming-trio-oc-16gb-gddr7-ekran-karti",
         "priceDiff": 46000
       }
     ],
@@ -812,6 +844,7 @@
         "group": "Model",
         "label": "DUAL GeForce RTX 3050",
         "productId": 1023,
+        "slug": "asus-dual-geforce-rtx-3050-oc-6gb-gddr6-ekran-karti",
         "priceDiff": -20000
       }
     ],
@@ -855,6 +888,7 @@
         "group": "Model",
         "label": "Radeon RX 7600 GAMING",
         "productId": 1022,
+        "slug": "gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-ekran-karti",
         "priceDiff": -29500
       }
     ],
@@ -898,6 +932,7 @@
         "group": "Model",
         "label": "GeForce RTX 5060 VENTUS",
         "productId": 1016,
+        "slug": "msi-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-ekran-karti",
         "priceDiff": -46000
       }
     ],
@@ -940,6 +975,7 @@
         "group": "Model",
         "label": "NITRO+ Radeon RX 9070",
         "productId": 1021,
+        "slug": "sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-ekran-karti",
         "priceDiff": 15500
       }
     ],
@@ -982,6 +1018,7 @@
         "group": "Model",
         "label": "PULSE Radeon RX 9060",
         "productId": 1020,
+        "slug": "sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-ekran-karti",
         "priceDiff": -15500
       }
     ],
@@ -1026,6 +1063,7 @@
         "group": "Model",
         "label": "GeForce RTX 5070 Ti",
         "productId": 1018,
+        "slug": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-ekran-karti",
         "priceDiff": 29500
       }
     ],
@@ -1069,6 +1107,7 @@
         "group": "Model",
         "label": "TUF Gaming GeForce RTX",
         "productId": 1017,
+        "slug": "asus-tuf-gaming-geforce-rtx-5070-oc-12gb-gddr7-ekran-karti",
         "priceDiff": 20000
       }
     ],
@@ -1110,12 +1149,14 @@
         "group": "Model",
         "label": "Vengeance LPX 16GB (2x8GB)",
         "productId": 1027,
+        "slug": "corsair-vengeance-lpx-16gb-2x8gb-ddr4-3200mhz-ram",
         "priceDiff": -3200
       },
       {
         "group": "Model",
         "label": "Dominator Titanium 64GB (2x32GB)",
         "productId": 1029,
+        "slug": "corsair-dominator-titanium-64gb-2x32gb-ddr5-6400mhz-ram",
         "priceDiff": 6200
       }
     ],
@@ -1154,12 +1195,14 @@
         "group": "Model",
         "label": "FURY Beast RGB 32GB",
         "productId": 1026,
+        "slug": "kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000mhz-ram",
         "priceDiff": 2100
       },
       {
         "group": "Model",
         "label": "FURY Renegade 48GB (2x24GB)",
         "productId": 1030,
+        "slug": "kingston-fury-renegade-48gb-2x24gb-ddr5-7200mhz-ram",
         "priceDiff": 5000
       }
     ],
@@ -1198,12 +1241,14 @@
         "group": "Model",
         "label": "FURY Beast 16GB (2x8GB)",
         "productId": 1025,
+        "slug": "kingston-fury-beast-16gb-2x8gb-ddr5-5600mhz-ram",
         "priceDiff": -2100
       },
       {
         "group": "Model",
         "label": "FURY Renegade 48GB (2x24GB)",
         "productId": 1030,
+        "slug": "kingston-fury-renegade-48gb-2x24gb-ddr5-7200mhz-ram",
         "priceDiff": 2900
       }
     ],
@@ -1243,12 +1288,14 @@
         "group": "Model",
         "label": "Vengeance RGB 32GB (2x16GB)",
         "productId": 1024,
+        "slug": "corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mhz-cl30-ram",
         "priceDiff": 3200
       },
       {
         "group": "Model",
         "label": "Dominator Titanium 64GB (2x32GB)",
         "productId": 1029,
+        "slug": "corsair-dominator-titanium-64gb-2x32gb-ddr5-6400mhz-ram",
         "priceDiff": 9400
       }
     ],
@@ -1323,12 +1370,14 @@
         "group": "Model",
         "label": "Vengeance RGB 32GB (2x16GB)",
         "productId": 1024,
+        "slug": "corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mhz-cl30-ram",
         "priceDiff": -6200
       },
       {
         "group": "Model",
         "label": "Vengeance LPX 16GB (2x8GB)",
         "productId": 1027,
+        "slug": "corsair-vengeance-lpx-16gb-2x8gb-ddr4-3200mhz-ram",
         "priceDiff": -9400
       }
     ],
@@ -1370,12 +1419,14 @@
         "group": "Model",
         "label": "FURY Beast 16GB (2x8GB)",
         "productId": 1025,
+        "slug": "kingston-fury-beast-16gb-2x8gb-ddr5-5600mhz-ram",
         "priceDiff": -5000
       },
       {
         "group": "Model",
         "label": "FURY Beast RGB 32GB",
         "productId": 1026,
+        "slug": "kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000mhz-ram",
         "priceDiff": -2900
       }
     ],
@@ -1413,6 +1464,7 @@
         "group": "Model",
         "label": "H6 Flow Beyaz Temperli",
         "productId": 1032,
+        "slug": "nzxt-h6-flow-beyaz-temperli-cam-atx-kasa",
         "priceDiff": 800
       }
     ],
@@ -1452,6 +1504,7 @@
         "group": "Model",
         "label": "H5 Flow RGB Temperli",
         "productId": 1031,
+        "slug": "nzxt-h5-flow-rgb-temperli-cam-atx-mid-tower-kasa",
         "priceDiff": -800
       }
     ],
@@ -1683,6 +1736,7 @@
         "group": "Model",
         "label": "A115 Çift Fanlı Hava",
         "productId": 1044,
+        "slug": "corsair-a115-cift-fanli-hava-sogutucu",
         "priceDiff": -4200
       }
     ],
@@ -1855,6 +1909,7 @@
         "group": "Model",
         "label": "iCUE LINK H150i RGB",
         "productId": 1039,
+        "slug": "corsair-icue-link-h150i-rgb-360mm-sivi-sogutucu",
         "priceDiff": 4200
       }
     ],
@@ -1894,6 +1949,7 @@
         "group": "Model",
         "label": "RM850x 850W 80+ Gold",
         "productId": 1046,
+        "slug": "corsair-rm850x-850w-80-gold-full-moduler-psu",
         "priceDiff": 1200
       }
     ],
@@ -1935,6 +1991,7 @@
         "group": "Model",
         "label": "RM750e 750W 80+ Gold",
         "productId": 1045,
+        "slug": "corsair-rm750e-750w-80-gold-full-moduler-psu",
         "priceDiff": -1200
       }
     ],
@@ -2139,12 +2196,14 @@
         "group": "Model",
         "label": "990 EVO Plus 2TB",
         "productId": 1053,
+        "slug": "samsung-990-evo-plus-2tb-nvme-m-2-ssd",
         "priceDiff": 1700
       },
       {
         "group": "Model",
         "label": "870 EVO 500GB 2.5\"",
         "productId": 1057,
+        "slug": "samsung-870-evo-500gb-2-5-sata-ssd",
         "priceDiff": -2300
       }
     ],
@@ -2187,12 +2246,14 @@
         "group": "Model",
         "label": "990 PRO 1TB NVMe",
         "productId": 1052,
+        "slug": "samsung-990-pro-1tb-nvme-m-2-ssd",
         "priceDiff": -1700
       },
       {
         "group": "Model",
         "label": "870 EVO 500GB 2.5\"",
         "productId": 1057,
+        "slug": "samsung-870-evo-500gb-2-5-sata-ssd",
         "priceDiff": -4000
       }
     ],
@@ -2233,6 +2294,7 @@
         "group": "Model",
         "label": "A400 480GB 2.5\" SATA",
         "productId": 1055,
+        "slug": "kingston-a400-480gb-2-5-sata-ssd",
         "priceDiff": -1000
       }
     ],
@@ -2271,6 +2333,7 @@
         "group": "Model",
         "label": "NV3 1TB NVMe M.2",
         "productId": 1054,
+        "slug": "kingston-nv3-1tb-nvme-m-2-ssd",
         "priceDiff": 1000
       }
     ],
@@ -2344,12 +2407,14 @@
         "group": "Model",
         "label": "990 PRO 1TB NVMe",
         "productId": 1052,
+        "slug": "samsung-990-pro-1tb-nvme-m-2-ssd",
         "priceDiff": 2300
       },
       {
         "group": "Model",
         "label": "990 EVO Plus 2TB",
         "productId": 1053,
+        "slug": "samsung-990-evo-plus-2tb-nvme-m-2-ssd",
         "priceDiff": 4000
       }
     ],
@@ -2423,6 +2488,7 @@
         "group": "Model",
         "label": "LOQ Essential Core i5",
         "productId": 1060,
+        "slug": "lenovo-loq-essential-core-i5-rtx-3050-16gb-512gb-15-6-notebook",
         "priceDiff": -12000
       }
     ],
@@ -2465,6 +2531,7 @@
         "group": "Model",
         "label": "LOQ 15AHP9 Ryzen 7",
         "productId": 1059,
+        "slug": "lenovo-loq-15ahp9-ryzen-7-8845hs-rtx-4060-16gb-512gb-15-6-gaming-notebook",
         "priceDiff": 12000
       }
     ],
@@ -2507,6 +2574,7 @@
         "group": "Model",
         "label": "Thin 15 Core i5",
         "productId": 1065,
+        "slug": "msi-thin-15-core-i5-rtx-4050-16gb-512gb-15-6-notebook",
         "priceDiff": -18000
       }
     ],
@@ -2550,6 +2618,7 @@
         "group": "Model",
         "label": "ROG Strix G18 Core",
         "productId": 1063,
+        "slug": "asus-rog-strix-g18-core-ultra-9-rtx-5080-32gb-2tb-18-notebook",
         "priceDiff": 60000
       }
     ],
@@ -2590,6 +2659,7 @@
         "group": "Model",
         "label": "TUF Gaming A16 Ryzen",
         "productId": 1062,
+        "slug": "asus-tuf-gaming-a16-ryzen-7-rtx-5070-32gb-1tb-16-notebook",
         "priceDiff": -60000
       }
     ],
@@ -2664,6 +2734,7 @@
         "group": "Model",
         "label": "Katana 15 Core i7",
         "productId": 1061,
+        "slug": "msi-katana-15-core-i7-rtx-5060-16gb-1tb-15-6-gaming-notebook",
         "priceDiff": 18000
       }
     ],
@@ -2704,18 +2775,21 @@
         "group": "Model",
         "label": "V16 Ryzen 5 7500F",
         "productId": 1067,
+        "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
         "priceDiff": 10000
       },
       {
         "group": "Model",
         "label": "V10 Core i5-14400F RTX",
         "productId": 1068,
+        "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
         "priceDiff": -12000
       },
       {
         "group": "Model",
         "label": "Ryzen 7 7800X3D RTX",
         "productId": 1069,
+        "slug": "kaiser-27-ryzen-7-7800x3d-rtx-5070-ti-32gb-2tb-gaming-pc",
         "priceDiff": 45000
       }
     ],
@@ -2759,18 +2833,21 @@
         "group": "Model",
         "label": "V21 Core Ultra 5",
         "productId": 1066,
+        "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
         "priceDiff": -10000
       },
       {
         "group": "Model",
         "label": "V10 Core i5-14400F RTX",
         "productId": 1068,
+        "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
         "priceDiff": -22000
       },
       {
         "group": "Model",
         "label": "Ryzen 7 7800X3D RTX",
         "productId": 1069,
+        "slug": "kaiser-27-ryzen-7-7800x3d-rtx-5070-ti-32gb-2tb-gaming-pc",
         "priceDiff": 35000
       }
     ],
@@ -2812,18 +2889,21 @@
         "group": "Model",
         "label": "V21 Core Ultra 5",
         "productId": 1066,
+        "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
         "priceDiff": 12000
       },
       {
         "group": "Model",
         "label": "V16 Ryzen 5 7500F",
         "productId": 1067,
+        "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
         "priceDiff": 22000
       },
       {
         "group": "Model",
         "label": "Ryzen 7 7800X3D RTX",
         "productId": 1069,
+        "slug": "kaiser-27-ryzen-7-7800x3d-rtx-5070-ti-32gb-2tb-gaming-pc",
         "priceDiff": 57000
       }
     ],
@@ -2864,18 +2944,21 @@
         "group": "Model",
         "label": "V21 Core Ultra 5",
         "productId": 1066,
+        "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
         "priceDiff": -45000
       },
       {
         "group": "Model",
         "label": "V16 Ryzen 5 7500F",
         "productId": 1067,
+        "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
         "priceDiff": -35000
       },
       {
         "group": "Model",
         "label": "V10 Core i5-14400F RTX",
         "productId": 1068,
+        "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
         "priceDiff": -57000
       }
     ],
@@ -2918,18 +3001,21 @@
         "group": "Model",
         "label": "V21 Core Ultra 5",
         "productId": 1066,
+        "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
         "priceDiff": -180000
       },
       {
         "group": "Model",
         "label": "V16 Ryzen 5 7500F",
         "productId": 1067,
+        "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
         "priceDiff": -170000
       },
       {
         "group": "Model",
         "label": "V10 Core i5-14400F RTX",
         "productId": 1068,
+        "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
         "priceDiff": -192000
       }
     ],
@@ -2973,18 +3059,21 @@
         "group": "Model",
         "label": "V21 Core Ultra 5",
         "productId": 1066,
+        "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
         "priceDiff": -35000
       },
       {
         "group": "Model",
         "label": "V16 Ryzen 5 7500F",
         "productId": 1067,
+        "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
         "priceDiff": -25000
       },
       {
         "group": "Model",
         "label": "V10 Core i5-14400F RTX",
         "productId": 1068,
+        "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
         "priceDiff": -47000
       }
     ],
@@ -3026,18 +3115,21 @@
         "group": "Model",
         "label": "V21 Core Ultra 5",
         "productId": 1066,
+        "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
         "priceDiff": -80000
       },
       {
         "group": "Model",
         "label": "V16 Ryzen 5 7500F",
         "productId": 1067,
+        "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
         "priceDiff": -70000
       },
       {
         "group": "Model",
         "label": "V10 Core i5-14400F RTX",
         "productId": 1068,
+        "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
         "priceDiff": -92000
       }
     ],
@@ -3079,6 +3171,7 @@
         "group": "Model",
         "label": "CQ32G3SE 31.5\" 165Hz Curved",
         "productId": 1079,
+        "slug": "aoc-cq32g3se-31-5-165hz-curved-va-monitor",
         "priceDiff": 2000
       }
     ],
@@ -3121,6 +3214,7 @@
         "group": "Model",
         "label": "MAG 272F X24 27\"",
         "productId": 1075,
+        "slug": "msi-mag-272f-x24-27-240hz-rapid-ips-gaming-monitor",
         "priceDiff": 1500
       }
     ],
@@ -3163,6 +3257,7 @@
         "group": "Model",
         "label": "MAG 245F X24 24.5\"",
         "productId": 1074,
+        "slug": "msi-mag-245f-x24-24-5-240hz-rapid-ips-gaming-monitor",
         "priceDiff": -1500
       }
     ],
@@ -3306,6 +3401,7 @@
         "group": "Model",
         "label": "25G50Z 24.5\" 240Hz 0.5ms",
         "productId": 1073,
+        "slug": "aoc-25g50z-24-5-240hz-0-5ms-fast-ips-gaming-monitor",
         "priceDiff": -2000
       }
     ],
@@ -3347,6 +3443,7 @@
         "group": "Model",
         "label": "BlackWidow V4 75% Hot-Swap",
         "productId": 1085,
+        "slug": "razer-blackwidow-v4-75-hot-swap-mekanik-klavye",
         "priceDiff": -3000
       }
     ],
@@ -3519,6 +3616,7 @@
         "group": "Model",
         "label": "Huntsman V3 Pro Analog",
         "productId": 1080,
+        "slug": "razer-huntsman-v3-pro-analog-optik-gaming-klavye",
         "priceDiff": 3000
       }
     ],
@@ -3594,6 +3692,7 @@
         "group": "Model",
         "label": "Viper V3 HyperSpeed Kablosuz",
         "productId": 1093,
+        "slug": "razer-viper-v3-hyperspeed-kablosuz-mouse",
         "priceDiff": -3500
       }
     ],
@@ -3634,6 +3733,7 @@
         "group": "Model",
         "label": "G102 Lightsync RGB Kablolu",
         "productId": 1090,
+        "slug": "logitech-g102-lightsync-rgb-kablolu-mouse",
         "priceDiff": -5400
       }
     ],
@@ -3709,6 +3809,7 @@
         "group": "Model",
         "label": "G PRO X SUPERLIGHT",
         "productId": 1088,
+        "slug": "logitech-g-pro-x-superlight-2-kablosuz-mouse",
         "priceDiff": 5400
       }
     ],
@@ -3818,6 +3919,7 @@
         "group": "Model",
         "label": "DeathAdder V4 Pro Kablosuz",
         "productId": 1087,
+        "slug": "razer-deathadder-v4-pro-kablosuz-gaming-mouse",
         "priceDiff": 3500
       }
     ],
@@ -3890,6 +3992,7 @@
         "group": "Model",
         "label": "Arctis Nova 1 Kablolu",
         "productId": 1098,
+        "slug": "steelseries-arctis-nova-1-kablolu-kulaklik",
         "priceDiff": -3400
       }
     ],
@@ -3993,6 +4096,7 @@
         "group": "Model",
         "label": "Arctis Nova 5 Kablosuz",
         "productId": 1095,
+        "slug": "steelseries-arctis-nova-5-kablosuz-gaming-kulaklik",
         "priceDiff": 3400
       }
     ],
@@ -4097,6 +4201,7 @@
         "group": "Model",
         "label": "Fortress Beyaz Oyuncu Koltuğu",
         "productId": 1106,
+        "slug": "gamepower-fortress-beyaz-oyuncu-koltugu",
         "priceDiff": -500
       }
     ],
@@ -4138,6 +4243,7 @@
         "group": "Model",
         "label": "TC500 LUXE Gri Oyuncu",
         "productId": 1107,
+        "slug": "corsair-tc500-luxe-gri-oyuncu-koltugu",
         "priceDiff": 7000
       }
     ],
@@ -4274,6 +4380,7 @@
         "group": "Model",
         "label": "Vesta Siyah Kumaş Oyuncu",
         "productId": 1101,
+        "slug": "gamepower-vesta-siyah-kumas-oyuncu-koltugu",
         "priceDiff": 500
       }
     ],
@@ -4313,6 +4420,7 @@
         "group": "Model",
         "label": "TC100 RELAXED Siyah Oyuncu",
         "productId": 1102,
+        "slug": "corsair-tc100-relaxed-siyah-oyuncu-koltugu",
         "priceDiff": -7000
       }
     ],

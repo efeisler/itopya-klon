@@ -8,6 +8,7 @@ export interface ProductVariant {
   label: string
   /** Bu varyantın ayrı bir ürün olarak karşılığı (varsa) */
   productId: number
+  slug: string
   priceDiff: number
 }
 
