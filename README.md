@@ -74,7 +74,17 @@ NUXT_PUBLIC_FIREBASE_APP_ID=...
 
 ### Görseller
 
-`public/images` altında yer tutucu SVG'ler vardır. Gerçek ürün görselleri elle indirilip **aynı dosya adlarıyla** koyulabilir (ör. `public/images/products/ekran-karti-1.webp`). Uzantı değişirse `npm run data:generate` öncesinde `server-api/scripts/generate-data.ts` içindeki uzantıyı güncelleyin.
+Varsayılan görseller `server-api/scripts/product-art.ts` ile üretilen SVG çizimlerdir: her kategori için 3 renk varyantı, kategori kutuları ve kampanya banner'ları. Yeniden üretmek için `npm run data:placeholders` çalıştırılır.
+
+Gerçek fotoğraf kullanmak için dosyayı elle indirip `public/images/` altına **SVG ile aynı adla** koymak yeterli; uzantı `.webp`, `.jpg`, `.jpeg`, `.png` veya `.avif` olabilir. API açılışta bu dosyaları bulur ve SVG yerine onları döndürür (`server-api/src/lib/db.ts`), JSON'u değiştirmeye gerek yok. Fotoğraf ekledikten sonra API'yi yeniden başlatın.
+
+| Ne değişir | Dosya adı örneği |
+|---|---|
+| Kategorideki tüm ürünlerin 1. görseli | `public/images/products/ekran-karti-1.jpg` |
+| Tek bir ürünün görselleri | `public/images/products/<ürün-slug>.jpg`, `<ürün-slug>-2.jpg` (slug, ürün sayfasının adresindeki addır) |
+| Ana sayfa kategori kutusu | `public/images/categories/ekran-karti.jpg` |
+| Kampanya / hero banner'ı | `public/images/banners/yilin-son-super-firsatlari.jpg` |
+| Marka logosu | `public/images/brands/msi.png` |
 
 ## Render stratejisi
 
