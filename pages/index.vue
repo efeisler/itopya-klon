@@ -128,6 +128,9 @@ useSeoMeta({
 }
 @media (max-width: 767px) {
   .home__spot { grid-template-columns: 1fr; }
+  /* Mobilde küçük bannerlar yatay kaydırılabilir tek satır */
+  .home__small { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .home__small > * { scroll-snap-align: start; }
   .home__skel-row { grid-template-columns: repeat(2, 1fr); }
 }
 </style>

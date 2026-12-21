@@ -56,9 +56,10 @@ onBeforeUnmount(() => clearInterval(timer))
 
 <style scoped>
 .hero { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--c-dark); }
-.hero__track { display: flex; transition: transform 0.5s ease; }
-.hero__slide { flex: 0 0 100%; }
-.hero__slide img { width: 100%; aspect-ratio: 3 / 1; object-fit: cover; }
+.hero__track { display: flex; height: 100%; transition: transform 0.5s ease; }
+.hero__slide { flex: 0 0 100%; height: 100%; }
+/* Yan kart daha uzunsa banner yüksekliği doldurur; tek başınayken 3:1 oranını korur */
+.hero__slide img { width: 100%; height: 100%; min-height: 100%; aspect-ratio: 3 / 1; object-fit: cover; }
 .hero__nav {
   position: absolute;
   top: 50%;
@@ -81,7 +82,7 @@ onBeforeUnmount(() => clearInterval(timer))
 .hero__dot { width: 10px; height: 10px; border-radius: 5px; border: 0; background: rgba(255, 255, 255, 0.55); cursor: pointer; transition: width 0.2s; }
 .hero__dot--active { width: 28px; background: var(--c-primary); }
 @media (max-width: 767px) {
-  .hero__slide img { aspect-ratio: 2 / 1; }
+  .hero__slide img { aspect-ratio: 3 / 1; }
   .hero__nav { display: none; }
 }
 </style>
