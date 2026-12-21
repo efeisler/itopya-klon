@@ -1,0 +1,4323 @@
+[
+  {
+    "id": 1001,
+    "slug": "amd-ryzen-5-7500f-3-7ghz-6-cekirdek-am5-islemci",
+    "name": "AMD Ryzen 5 7500F 3.7GHz 6 Çekirdek AM5 İşlemci",
+    "brandSlug": "amd",
+    "categorySlug": "islemci",
+    "price": 5899,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 29,
+    "rating": 3.6,
+    "reviewCount": 104,
+    "soldCount": 482,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg"
+    ],
+    "specs": {
+      "Marka": "AMD",
+      "Soket": "AM5",
+      "Çekirdek Sayısı": "6",
+      "İşlemci Serisi": "Ryzen 5",
+      "TDP": "65W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D 4.2GHz",
+        "productId": 1002,
+        "priceDiff": 10600
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 9700X 3.8GHz",
+        "productId": 1003,
+        "priceDiff": 7400
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 9 9950X 4.3GHz",
+        "productId": 1004,
+        "priceDiff": 20100
+      }
+    ],
+    "description": "AMD Ryzen 5 7500F 3.7GHz 6 Çekirdek AM5 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+    "id": 1002,
+    "slug": "amd-ryzen-7-7800x3d-4-2ghz-8-cekirdek-am5-islemci",
+    "name": "AMD Ryzen 7 7800X3D 4.2GHz 8 Çekirdek AM5 İşlemci",
+    "brandSlug": "amd",
+    "categorySlug": "islemci",
+    "price": 16499,
+    "oldPrice": 19299,
+    "cartPrice": null,
+    "stock": 19,
+    "rating": 4.1,
+    "reviewCount": 10,
+    "soldCount": 2360,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg"
+    ],
+    "specs": {
+      "Marka": "AMD",
+      "Soket": "AM5",
+      "Çekirdek Sayısı": "8",
+      "İşlemci Serisi": "Ryzen 7",
+      "TDP": "120W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Ryzen 5 7500F 3.7GHz",
+        "productId": 1001,
+        "priceDiff": -10600
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 9700X 3.8GHz",
+        "productId": 1003,
+        "priceDiff": -3200
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 9 9950X 4.3GHz",
+        "productId": 1004,
+        "priceDiff": 9500
+      }
+    ],
+    "description": "AMD Ryzen 7 7800X3D 4.2GHz 8 Çekirdek AM5 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-10-14T00:00:00.000Z"
+  },
+  {
+    "id": 1003,
+    "slug": "amd-ryzen-7-9700x-3-8ghz-8-cekirdek-am5-islemci",
+    "name": "AMD Ryzen 7 9700X 3.8GHz 8 Çekirdek AM5 İşlemci",
+    "brandSlug": "amd",
+    "categorySlug": "islemci",
+    "price": 13299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 16,
+    "rating": 4.1,
+    "reviewCount": 45,
+    "soldCount": 1250,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg"
+    ],
+    "specs": {
+      "Marka": "AMD",
+      "Soket": "AM5",
+      "Çekirdek Sayısı": "8",
+      "İşlemci Serisi": "Ryzen 7",
+      "TDP": "65W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Ryzen 5 7500F 3.7GHz",
+        "productId": 1001,
+        "priceDiff": -7400
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D 4.2GHz",
+        "productId": 1002,
+        "priceDiff": 3200
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 9 9950X 4.3GHz",
+        "productId": 1004,
+        "priceDiff": 12700
+      }
+    ],
+    "description": "AMD Ryzen 7 9700X 3.8GHz 8 Çekirdek AM5 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+    "id": 1004,
+    "slug": "amd-ryzen-9-9950x-4-3ghz-16-cekirdek-am5-islemci",
+    "name": "AMD Ryzen 9 9950X 4.3GHz 16 Çekirdek AM5 İşlemci",
+    "brandSlug": "amd",
+    "categorySlug": "islemci",
+    "price": 25999,
+    "oldPrice": 32499,
+    "cartPrice": 24699,
+    "stock": 39,
+    "rating": 4.3,
+    "reviewCount": 234,
+    "soldCount": 872,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg"
+    ],
+    "specs": {
+      "Marka": "AMD",
+      "Soket": "AM5",
+      "Çekirdek Sayısı": "16",
+      "İşlemci Serisi": "Ryzen 9",
+      "TDP": "170W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Ryzen 5 7500F 3.7GHz",
+        "productId": 1001,
+        "priceDiff": -20100
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D 4.2GHz",
+        "productId": 1002,
+        "priceDiff": -9500
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 9700X 3.8GHz",
+        "productId": 1003,
+        "priceDiff": -12700
+      }
+    ],
+    "description": "AMD Ryzen 9 9950X 4.3GHz 16 Çekirdek AM5 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": 1005,
+    "slug": "amd-ryzen-5-5600-3-5ghz-6-cekirdek-am4-islemci",
+    "name": "AMD Ryzen 5 5600 3.5GHz 6 Çekirdek AM4 İşlemci",
+    "brandSlug": "amd",
+    "categorySlug": "islemci",
+    "price": 3799,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 23,
+    "rating": 4.2,
+    "reviewCount": 314,
+    "soldCount": 1841,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg"
+    ],
+    "specs": {
+      "Marka": "AMD",
+      "Soket": "AM4",
+      "Çekirdek Sayısı": "6",
+      "İşlemci Serisi": "Ryzen 5",
+      "TDP": "65W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Ryzen 5 7500F 3.7GHz",
+        "productId": 1001,
+        "priceDiff": 2100
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D 4.2GHz",
+        "productId": 1002,
+        "priceDiff": 12700
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 9700X 3.8GHz",
+        "productId": 1003,
+        "priceDiff": 9500
+      }
+    ],
+    "description": "AMD Ryzen 5 5600 3.5GHz 6 Çekirdek AM4 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+    "id": 1006,
+    "slug": "intel-core-ultra-5-225f-3-3ghz-10-cekirdek-lga1851-islemci",
+    "name": "Intel Core Ultra 5 225F 3.3GHz 10 Çekirdek LGA1851 İşlemci",
+    "brandSlug": "intel",
+    "categorySlug": "islemci",
+    "price": 7499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 8,
+    "rating": 3.8,
+    "reviewCount": 144,
+    "soldCount": 2543,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg"
+    ],
+    "specs": {
+      "Marka": "Intel",
+      "Soket": "LGA1851",
+      "Çekirdek Sayısı": "10",
+      "İşlemci Serisi": "Core Ultra 5",
+      "TDP": "65W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Core Ultra 7 265K",
+        "productId": 1007,
+        "priceDiff": 7500
+      },
+      {
+        "group": "Model",
+        "label": "Core i5-14400F 2.5GHz 10",
+        "productId": 1008,
+        "priceDiff": -1200
+      }
+    ],
+    "description": "Intel Core Ultra 5 225F 3.3GHz 10 Çekirdek LGA1851 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+    "id": 1007,
+    "slug": "intel-core-ultra-7-265k-3-9ghz-20-cekirdek-lga1851-islemci",
+    "name": "Intel Core Ultra 7 265K 3.9GHz 20 Çekirdek LGA1851 İşlemci",
+    "brandSlug": "intel",
+    "categorySlug": "islemci",
+    "price": 14999,
+    "oldPrice": null,
+    "cartPrice": 14249,
+    "stock": 53,
+    "rating": 4.4,
+    "reviewCount": 162,
+    "soldCount": 1388,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg",
+      "/images/products/islemci-1.svg"
+    ],
+    "specs": {
+      "Marka": "Intel",
+      "Soket": "LGA1851",
+      "Çekirdek Sayısı": "20",
+      "İşlemci Serisi": "Core Ultra 7",
+      "TDP": "125W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Core Ultra 5 225F",
+        "productId": 1006,
+        "priceDiff": -7500
+      },
+      {
+        "group": "Model",
+        "label": "Core i5-14400F 2.5GHz 10",
+        "productId": 1008,
+        "priceDiff": -8700
+      }
+    ],
+    "description": "Intel Core Ultra 7 265K 3.9GHz 20 Çekirdek LGA1851 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+    "id": 1008,
+    "slug": "intel-core-i5-14400f-2-5ghz-10-cekirdek-lga1700-islemci",
+    "name": "Intel Core i5-14400F 2.5GHz 10 Çekirdek LGA1700 İşlemci",
+    "brandSlug": "intel",
+    "categorySlug": "islemci",
+    "price": 6299,
+    "oldPrice": 7869,
+    "cartPrice": null,
+    "stock": 17,
+    "rating": 4.5,
+    "reviewCount": 91,
+    "soldCount": 742,
+    "images": [
+      "/images/products/islemci-1.svg",
+      "/images/products/islemci-2.svg",
+      "/images/products/islemci-3.svg"
+    ],
+    "specs": {
+      "Marka": "Intel",
+      "Soket": "LGA1700",
+      "Çekirdek Sayısı": "10",
+      "İşlemci Serisi": "Core i5",
+      "TDP": "65W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Core Ultra 5 225F",
+        "productId": 1006,
+        "priceDiff": 1200
+      },
+      {
+        "group": "Model",
+        "label": "Core Ultra 7 265K",
+        "productId": 1007,
+        "priceDiff": 8700
+      }
+    ],
+    "description": "Intel Core i5-14400F 2.5GHz 10 Çekirdek LGA1700 İşlemci, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+    "id": 1009,
+    "slug": "msi-mag-b650-tomahawk-wifi-ddr5-am5-atx-anakart",
+    "name": "MSI MAG B650 TOMAHAWK WIFI DDR5 AM5 ATX Anakart",
+    "brandSlug": "msi",
+    "categorySlug": "anakart",
+    "price": 8999,
+    "oldPrice": 10439,
+    "cartPrice": null,
+    "stock": 17,
+    "rating": 3.9,
+    "reviewCount": 344,
+    "soldCount": 1567,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg",
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Form Faktörü": "ATX",
+      "Yonga": "B650",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "PRO B760M-P DDR4 LGA1700",
+        "productId": 1012,
+        "priceDiff": -5000
+      },
+      {
+        "group": "Model",
+        "label": "B550 GAMING GEN3 DDR4",
+        "productId": 1015,
+        "priceDiff": -5500
+      }
+    ],
+    "description": "MSI MAG B650 TOMAHAWK WIFI DDR5 AM5 ATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+    "id": 1010,
+    "slug": "asus-tuf-gaming-b650-plus-wifi-ddr5-am5-atx-anakart",
+    "name": "ASUS TUF GAMING B650-PLUS WIFI DDR5 AM5 ATX Anakart",
+    "brandSlug": "asus",
+    "categorySlug": "anakart",
+    "price": 8499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 44,
+    "rating": 4,
+    "reviewCount": 73,
+    "soldCount": 1691,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg",
+      "/images/products/anakart-1.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Form Faktörü": "ATX",
+      "Yonga": "B650",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "PRIME B860M-A WIFI DDR5",
+        "productId": 1013,
+        "priceDiff": -1700
+      }
+    ],
+    "description": "ASUS TUF GAMING B650-PLUS WIFI DDR5 AM5 ATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "id": 1011,
+    "slug": "gigabyte-x870-aorus-elite-wifi7-ddr5-am5-atx-anakart",
+    "name": "GIGABYTE X870 AORUS ELITE WIFI7 DDR5 AM5 ATX Anakart",
+    "brandSlug": "gigabyte",
+    "categorySlug": "anakart",
+    "price": 14499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 1,
+    "rating": 4,
+    "reviewCount": 417,
+    "soldCount": 143,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg",
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Form Faktörü": "ATX",
+      "Yonga": "X870",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan",
+      "sinirli-stok"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Z890 AORUS ELITE WIFI7",
+        "productId": 1014,
+        "priceDiff": -500
+      }
+    ],
+    "description": "GIGABYTE X870 AORUS ELITE WIFI7 DDR5 AM5 ATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+    "id": 1012,
+    "slug": "msi-pro-b760m-p-ddr4-lga1700-matx-anakart",
+    "name": "MSI PRO B760M-P DDR4 LGA1700 mATX Anakart",
+    "brandSlug": "msi",
+    "categorySlug": "anakart",
+    "price": 3999,
+    "oldPrice": null,
+    "cartPrice": 3799,
+    "stock": 48,
+    "rating": 4.5,
+    "reviewCount": 389,
+    "soldCount": 1192,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg",
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Soket": "LGA1700",
+      "Bellek Tipi": "DDR4",
+      "Form Faktörü": "mATX",
+      "Yonga": "B760",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "MAG B650 TOMAHAWK WIFI",
+        "productId": 1009,
+        "priceDiff": 5000
+      },
+      {
+        "group": "Model",
+        "label": "B550 GAMING GEN3 DDR4",
+        "productId": 1015,
+        "priceDiff": -500
+      }
+    ],
+    "description": "MSI PRO B760M-P DDR4 LGA1700 mATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": 1013,
+    "slug": "asus-prime-b860m-a-wifi-ddr5-lga1851-matx-anakart",
+    "name": "ASUS PRIME B860M-A WIFI DDR5 LGA1851 mATX Anakart",
+    "brandSlug": "asus",
+    "categorySlug": "anakart",
+    "price": 6799,
+    "oldPrice": null,
+    "cartPrice": 6459,
+    "stock": 19,
+    "rating": 4.6,
+    "reviewCount": 1,
+    "soldCount": 2588,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Soket": "LGA1851",
+      "Bellek Tipi": "DDR5",
+      "Form Faktörü": "mATX",
+      "Yonga": "B860",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "TUF GAMING B650-PLUS WIFI",
+        "productId": 1010,
+        "priceDiff": 1700
+      }
+    ],
+    "description": "ASUS PRIME B860M-A WIFI DDR5 LGA1851 mATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-04-12T00:00:00.000Z"
+  },
+  {
+    "id": 1014,
+    "slug": "gigabyte-z890-aorus-elite-wifi7-ddr5-lga1851-atx-anakart",
+    "name": "GIGABYTE Z890 AORUS ELITE WIFI7 DDR5 LGA1851 ATX Anakart",
+    "brandSlug": "gigabyte",
+    "categorySlug": "anakart",
+    "price": 13999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 39,
+    "rating": 3.7,
+    "reviewCount": 71,
+    "soldCount": 1374,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Soket": "LGA1851",
+      "Bellek Tipi": "DDR5",
+      "Form Faktörü": "ATX",
+      "Yonga": "Z890",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "X870 AORUS ELITE WIFI7",
+        "productId": 1011,
+        "priceDiff": 500
+      }
+    ],
+    "description": "GIGABYTE Z890 AORUS ELITE WIFI7 DDR5 LGA1851 ATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-17T00:00:00.000Z"
+  },
+  {
+    "id": 1015,
+    "slug": "msi-b550-gaming-gen3-ddr4-am4-atx-anakart",
+    "name": "MSI B550 GAMING GEN3 DDR4 AM4 ATX Anakart",
+    "brandSlug": "msi",
+    "categorySlug": "anakart",
+    "price": 3499,
+    "oldPrice": 3879,
+    "cartPrice": 3324,
+    "stock": 0,
+    "rating": 4.2,
+    "reviewCount": 276,
+    "soldCount": 2752,
+    "images": [
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg",
+      "/images/products/anakart-3.svg",
+      "/images/products/anakart-1.svg",
+      "/images/products/anakart-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Form Faktörü": "ATX",
+      "Yonga": "B550",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "MAG B650 TOMAHAWK WIFI",
+        "productId": 1009,
+        "priceDiff": 5500
+      },
+      {
+        "group": "Model",
+        "label": "PRO B760M-P DDR4 LGA1700",
+        "productId": 1012,
+        "priceDiff": 500
+      }
+    ],
+    "description": "MSI B550 GAMING GEN3 DDR4 AM4 ATX Anakart, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": 1016,
+    "slug": "msi-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-ekran-karti",
+    "name": "MSI GeForce RTX 5060 VENTUS 2X OC 8GB GDDR7 Ekran Kartı",
+    "brandSlug": "msi",
+    "categorySlug": "ekran-karti",
+    "price": 13999,
+    "oldPrice": 16099,
+    "cartPrice": 13299,
+    "stock": 0,
+    "rating": 3.9,
+    "reviewCount": 339,
+    "soldCount": 2416,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "GPU Üreticisi": "NVIDIA",
+      "GPU Bellek Kapasitesi": "8GB",
+      "Bellek Tipi": "GDDR7",
+      "Önerilen PSU": "550W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "GeForce RTX 5080 GAMING",
+        "productId": 1019,
+        "priceDiff": 46000
+      }
+    ],
+    "description": "MSI GeForce RTX 5060 VENTUS 2X OC 8GB GDDR7 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-04-20T00:00:00.000Z"
+  },
+  {
+    "id": 1017,
+    "slug": "asus-tuf-gaming-geforce-rtx-5070-oc-12gb-gddr7-ekran-karti",
+    "name": "ASUS TUF Gaming GeForce RTX 5070 OC 12GB GDDR7 Ekran Kartı",
+    "brandSlug": "asus",
+    "categorySlug": "ekran-karti",
+    "price": 27999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 20,
+    "rating": 4.3,
+    "reviewCount": 398,
+    "soldCount": 2247,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "GPU Üreticisi": "NVIDIA",
+      "GPU Bellek Kapasitesi": "12GB",
+      "Bellek Tipi": "GDDR7",
+      "Önerilen PSU": "750W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "DUAL GeForce RTX 3050",
+        "productId": 1023,
+        "priceDiff": -20000
+      }
+    ],
+    "description": "ASUS TUF Gaming GeForce RTX 5070 OC 12GB GDDR7 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-07-13T00:00:00.000Z"
+  },
+  {
+    "id": 1018,
+    "slug": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-ekran-karti",
+    "name": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16GB GDDR7 Ekran Kartı",
+    "brandSlug": "gigabyte",
+    "categorySlug": "ekran-karti",
+    "price": 39999,
+    "oldPrice": 46799,
+    "cartPrice": null,
+    "stock": 6,
+    "rating": 4.4,
+    "reviewCount": 264,
+    "soldCount": 970,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "GPU Üreticisi": "NVIDIA",
+      "GPU Bellek Kapasitesi": "16GB",
+      "Bellek Tipi": "GDDR7",
+      "Önerilen PSU": "750W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Radeon RX 7600 GAMING",
+        "productId": 1022,
+        "priceDiff": -29500
+      }
+    ],
+    "description": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16GB GDDR7 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": 1019,
+    "slug": "msi-geforce-rtx-5080-gaming-trio-oc-16gb-gddr7-ekran-karti",
+    "name": "MSI GeForce RTX 5080 GAMING TRIO OC 16GB GDDR7 Ekran Kartı",
+    "brandSlug": "msi",
+    "categorySlug": "ekran-karti",
+    "price": 59999,
+    "oldPrice": null,
+    "cartPrice": 56999,
+    "stock": 53,
+    "rating": 4.3,
+    "reviewCount": 330,
+    "soldCount": 93,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "GPU Üreticisi": "NVIDIA",
+      "GPU Bellek Kapasitesi": "16GB",
+      "Bellek Tipi": "GDDR7",
+      "Önerilen PSU": "850W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "GeForce RTX 5060 VENTUS",
+        "productId": 1016,
+        "priceDiff": -46000
+      }
+    ],
+    "description": "MSI GeForce RTX 5080 GAMING TRIO OC 16GB GDDR7 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-08-14T00:00:00.000Z"
+  },
+  {
+    "id": 1020,
+    "slug": "sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-ekran-karti",
+    "name": "SAPPHIRE PULSE Radeon RX 9060 XT 16GB GDDR6 Ekran Kartı",
+    "brandSlug": "sapphire",
+    "categorySlug": "ekran-karti",
+    "price": 17499,
+    "oldPrice": 19599,
+    "cartPrice": 16624,
+    "stock": 0,
+    "rating": 4.9,
+    "reviewCount": 369,
+    "soldCount": 59,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg"
+    ],
+    "specs": {
+      "Marka": "SAPPHIRE",
+      "GPU Üreticisi": "AMD",
+      "GPU Bellek Kapasitesi": "16GB",
+      "Bellek Tipi": "GDDR6",
+      "Önerilen PSU": "650W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "NITRO+ Radeon RX 9070",
+        "productId": 1021,
+        "priceDiff": 15500
+      }
+    ],
+    "description": "SAPPHIRE PULSE Radeon RX 9060 XT 16GB GDDR6 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-09-23T00:00:00.000Z"
+  },
+  {
+    "id": 1021,
+    "slug": "sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-ekran-karti",
+    "name": "SAPPHIRE NITRO+ Radeon RX 9070 XT 16GB GDDR6 Ekran Kartı",
+    "brandSlug": "sapphire",
+    "categorySlug": "ekran-karti",
+    "price": 32999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 14,
+    "rating": 3.7,
+    "reviewCount": 407,
+    "soldCount": 1939,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg"
+    ],
+    "specs": {
+      "Marka": "SAPPHIRE",
+      "GPU Üreticisi": "AMD",
+      "GPU Bellek Kapasitesi": "16GB",
+      "Bellek Tipi": "GDDR6",
+      "Önerilen PSU": "850W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "PULSE Radeon RX 9060",
+        "productId": 1020,
+        "priceDiff": -15500
+      }
+    ],
+    "description": "SAPPHIRE NITRO+ Radeon RX 9070 XT 16GB GDDR6 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-20T00:00:00.000Z"
+  },
+  {
+    "id": 1022,
+    "slug": "gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-ekran-karti",
+    "name": "GIGABYTE Radeon RX 7600 GAMING OC 8GB GDDR6 Ekran Kartı",
+    "brandSlug": "gigabyte",
+    "categorySlug": "ekran-karti",
+    "price": 10499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 16,
+    "rating": 4.1,
+    "reviewCount": 358,
+    "soldCount": 1345,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "GPU Üreticisi": "AMD",
+      "GPU Bellek Kapasitesi": "8GB",
+      "Bellek Tipi": "GDDR6",
+      "Önerilen PSU": "550W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "GeForce RTX 5070 Ti",
+        "productId": 1018,
+        "priceDiff": 29500
+      }
+    ],
+    "description": "GIGABYTE Radeon RX 7600 GAMING OC 8GB GDDR6 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-05T00:00:00.000Z"
+  },
+  {
+    "id": 1023,
+    "slug": "asus-dual-geforce-rtx-3050-oc-6gb-gddr6-ekran-karti",
+    "name": "ASUS DUAL GeForce RTX 3050 OC 6GB GDDR6 Ekran Kartı",
+    "brandSlug": "asus",
+    "categorySlug": "ekran-karti",
+    "price": 7999,
+    "oldPrice": 9919,
+    "cartPrice": 7599,
+    "stock": 20,
+    "rating": 4.6,
+    "reviewCount": 363,
+    "soldCount": 710,
+    "images": [
+      "/images/products/ekran-karti-1.svg",
+      "/images/products/ekran-karti-2.svg",
+      "/images/products/ekran-karti-3.svg",
+      "/images/products/ekran-karti-1.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "GPU Üreticisi": "NVIDIA",
+      "GPU Bellek Kapasitesi": "6GB",
+      "Bellek Tipi": "GDDR6",
+      "Önerilen PSU": "450W",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "TUF Gaming GeForce RTX",
+        "productId": 1017,
+        "priceDiff": 20000
+      }
+    ],
+    "description": "ASUS DUAL GeForce RTX 3050 OC 6GB GDDR6 Ekran Kartı, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+    "id": 1024,
+    "slug": "corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mhz-cl30-ram",
+    "name": "CORSAIR Vengeance RGB 32GB (2x16GB) DDR5 6000MHz CL30 RAM",
+    "brandSlug": "corsair",
+    "categorySlug": "ram",
+    "price": 4799,
+    "oldPrice": 5899,
+    "cartPrice": null,
+    "stock": 45,
+    "rating": 4.8,
+    "reviewCount": 311,
+    "soldCount": 711,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg",
+      "/images/products/ram-1.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Bellek Tipi": "DDR5",
+      "Kapasite": "32GB",
+      "Hız": "6000MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Vengeance LPX 16GB (2x8GB)",
+        "productId": 1027,
+        "priceDiff": -3200
+      },
+      {
+        "group": "Model",
+        "label": "Dominator Titanium 64GB (2x32GB)",
+        "productId": 1029,
+        "priceDiff": 6200
+      }
+    ],
+    "description": "CORSAIR Vengeance RGB 32GB (2x16GB) DDR5 6000MHz CL30 RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": 1025,
+    "slug": "kingston-fury-beast-16gb-2x8gb-ddr5-5600mhz-ram",
+    "name": "Kingston FURY Beast 16GB (2x8GB) DDR5 5600MHz RAM",
+    "brandSlug": "kingston",
+    "categorySlug": "ram",
+    "price": 2299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4,
+    "reviewCount": 356,
+    "soldCount": 1860,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg"
+    ],
+    "specs": {
+      "Marka": "Kingston",
+      "Bellek Tipi": "DDR5",
+      "Kapasite": "16GB",
+      "Hız": "5600MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "FURY Beast RGB 32GB",
+        "productId": 1026,
+        "priceDiff": 2100
+      },
+      {
+        "group": "Model",
+        "label": "FURY Renegade 48GB (2x24GB)",
+        "productId": 1030,
+        "priceDiff": 5000
+      }
+    ],
+    "description": "Kingston FURY Beast 16GB (2x8GB) DDR5 5600MHz RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-09-05T00:00:00.000Z"
+  },
+  {
+    "id": 1026,
+    "slug": "kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000mhz-ram",
+    "name": "Kingston FURY Beast RGB 32GB (2x16GB) DDR5 6000MHz RAM",
+    "brandSlug": "kingston",
+    "categorySlug": "ram",
+    "price": 4399,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 46,
+    "rating": 4.8,
+    "reviewCount": 177,
+    "soldCount": 1563,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg"
+    ],
+    "specs": {
+      "Marka": "Kingston",
+      "Bellek Tipi": "DDR5",
+      "Kapasite": "32GB",
+      "Hız": "6000MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "FURY Beast 16GB (2x8GB)",
+        "productId": 1025,
+        "priceDiff": -2100
+      },
+      {
+        "group": "Model",
+        "label": "FURY Renegade 48GB (2x24GB)",
+        "productId": 1030,
+        "priceDiff": 2900
+      }
+    ],
+    "description": "Kingston FURY Beast RGB 32GB (2x16GB) DDR5 6000MHz RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": 1027,
+    "slug": "corsair-vengeance-lpx-16gb-2x8gb-ddr4-3200mhz-ram",
+    "name": "CORSAIR Vengeance LPX 16GB (2x8GB) DDR4 3200MHz RAM",
+    "brandSlug": "corsair",
+    "categorySlug": "ram",
+    "price": 1599,
+    "oldPrice": 1759,
+    "cartPrice": null,
+    "stock": 56,
+    "rating": 3.6,
+    "reviewCount": 168,
+    "soldCount": 2698,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg",
+      "/images/products/ram-1.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Bellek Tipi": "DDR4",
+      "Kapasite": "16GB",
+      "Hız": "3200MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Vengeance RGB 32GB (2x16GB)",
+        "productId": 1024,
+        "priceDiff": 3200
+      },
+      {
+        "group": "Model",
+        "label": "Dominator Titanium 64GB (2x32GB)",
+        "productId": 1029,
+        "priceDiff": 9400
+      }
+    ],
+    "description": "CORSAIR Vengeance LPX 16GB (2x8GB) DDR4 3200MHz RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": 1028,
+    "slug": "gamepower-bloodborn-rgb-16gb-2x8gb-ddr4-3600mhz-ram",
+    "name": "GamePower Bloodborn RGB 16GB (2x8GB) DDR4 3600MHz RAM",
+    "brandSlug": "gamepower",
+    "categorySlug": "ram",
+    "price": 1399,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4.4,
+    "reviewCount": 356,
+    "soldCount": 2535,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg",
+      "/images/products/ram-1.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Bellek Tipi": "DDR4",
+      "Kapasite": "16GB",
+      "Hız": "3600MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "GamePower Bloodborn RGB 16GB (2x8GB) DDR4 3600MHz RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-02-12T00:00:00.000Z"
+  },
+  {
+    "id": 1029,
+    "slug": "corsair-dominator-titanium-64gb-2x32gb-ddr5-6400mhz-ram",
+    "name": "CORSAIR Dominator Titanium 64GB (2x32GB) DDR5 6400MHz RAM",
+    "brandSlug": "corsair",
+    "categorySlug": "ram",
+    "price": 10999,
+    "oldPrice": null,
+    "cartPrice": 10449,
+    "stock": 60,
+    "rating": 3.8,
+    "reviewCount": 8,
+    "soldCount": 2582,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg",
+      "/images/products/ram-1.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Bellek Tipi": "DDR5",
+      "Kapasite": "64GB",
+      "Hız": "6400MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Vengeance RGB 32GB (2x16GB)",
+        "productId": 1024,
+        "priceDiff": -6200
+      },
+      {
+        "group": "Model",
+        "label": "Vengeance LPX 16GB (2x8GB)",
+        "productId": 1027,
+        "priceDiff": -9400
+      }
+    ],
+    "description": "CORSAIR Dominator Titanium 64GB (2x32GB) DDR5 6400MHz RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": 1030,
+    "slug": "kingston-fury-renegade-48gb-2x24gb-ddr5-7200mhz-ram",
+    "name": "Kingston FURY Renegade 48GB (2x24GB) DDR5 7200MHz RAM",
+    "brandSlug": "kingston",
+    "categorySlug": "ram",
+    "price": 7299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 29,
+    "rating": 3.9,
+    "reviewCount": 64,
+    "soldCount": 1625,
+    "images": [
+      "/images/products/ram-1.svg",
+      "/images/products/ram-2.svg",
+      "/images/products/ram-3.svg",
+      "/images/products/ram-1.svg"
+    ],
+    "specs": {
+      "Marka": "Kingston",
+      "Bellek Tipi": "DDR5",
+      "Kapasite": "48GB",
+      "Hız": "7200MHz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "FURY Beast 16GB (2x8GB)",
+        "productId": 1025,
+        "priceDiff": -5000
+      },
+      {
+        "group": "Model",
+        "label": "FURY Beast RGB 32GB",
+        "productId": 1026,
+        "priceDiff": -2900
+      }
+    ],
+    "description": "Kingston FURY Renegade 48GB (2x24GB) DDR5 7200MHz RAM, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "id": 1031,
+    "slug": "nzxt-h5-flow-rgb-temperli-cam-atx-mid-tower-kasa",
+    "name": "NZXT H5 Flow RGB Temperli Cam ATX Mid-Tower Kasa",
+    "brandSlug": "nzxt",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 3999,
+    "oldPrice": 4679,
+    "cartPrice": null,
+    "stock": 25,
+    "rating": 4.3,
+    "reviewCount": 182,
+    "soldCount": 1969,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg"
+    ],
+    "specs": {
+      "Marka": "NZXT",
+      "Form Faktörü": "ATX",
+      "Renk": "Siyah",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "H6 Flow Beyaz Temperli",
+        "productId": 1032,
+        "priceDiff": 800
+      }
+    ],
+    "description": "NZXT H5 Flow RGB Temperli Cam ATX Mid-Tower Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+    "id": 1032,
+    "slug": "nzxt-h6-flow-beyaz-temperli-cam-atx-kasa",
+    "name": "NZXT H6 Flow Beyaz Temperli Cam ATX Kasa",
+    "brandSlug": "nzxt",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 4799,
+    "oldPrice": 5419,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4.4,
+    "reviewCount": 0,
+    "soldCount": 507,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg",
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg"
+    ],
+    "specs": {
+      "Marka": "NZXT",
+      "Form Faktörü": "ATX",
+      "Renk": "Beyaz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "H5 Flow RGB Temperli",
+        "productId": 1031,
+        "priceDiff": -800
+      }
+    ],
+    "description": "NZXT H6 Flow Beyaz Temperli Cam ATX Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-11-04T00:00:00.000Z"
+  },
+  {
+    "id": 1033,
+    "slug": "corsair-3500x-argb-temperli-cam-atx-mid-tower-kasa",
+    "name": "CORSAIR 3500X ARGB Temperli Cam ATX Mid-Tower Kasa",
+    "brandSlug": "corsair",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 4299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 30,
+    "rating": 3.8,
+    "reviewCount": 320,
+    "soldCount": 2142,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg",
+      "/images/products/bilgisayar-kasalari-1.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Form Faktörü": "ATX",
+      "Renk": "Siyah",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "CORSAIR 3500X ARGB Temperli Cam ATX Mid-Tower Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-07-19T00:00:00.000Z"
+  },
+  {
+    "id": 1034,
+    "slug": "msi-mag-forge-120a-airflow-atx-kasa",
+    "name": "MSI MAG FORGE 120A AIRFLOW ATX Kasa",
+    "brandSlug": "msi",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 1899,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 10,
+    "rating": 3.7,
+    "reviewCount": 124,
+    "soldCount": 1171,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg",
+      "/images/products/bilgisayar-kasalari-1.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Form Faktörü": "ATX",
+      "Renk": "Siyah",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "MSI MAG FORGE 120A AIRFLOW ATX Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-01-08T00:00:00.000Z"
+  },
+  {
+    "id": 1035,
+    "slug": "gamepower-cyclone-beyaz-4-argb-fanli-matx-kasa",
+    "name": "GamePower Cyclone Beyaz 4 ARGB Fanlı mATX Kasa",
+    "brandSlug": "gamepower",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 1299,
+    "oldPrice": 1449,
+    "cartPrice": 1234,
+    "stock": 18,
+    "rating": 3.7,
+    "reviewCount": 412,
+    "soldCount": 2947,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg",
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Form Faktörü": "mATX",
+      "Renk": "Beyaz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [],
+    "description": "GamePower Cyclone Beyaz 4 ARGB Fanlı mATX Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+    "id": 1036,
+    "slug": "asus-tuf-gaming-gt302-argb-atx-kasa",
+    "name": "ASUS TUF Gaming GT302 ARGB ATX Kasa",
+    "brandSlug": "asus",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 4499,
+    "oldPrice": 4859,
+    "cartPrice": null,
+    "stock": 54,
+    "rating": 4.3,
+    "reviewCount": 74,
+    "soldCount": 1645,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Form Faktörü": "ATX",
+      "Renk": "Siyah",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [],
+    "description": "ASUS TUF Gaming GT302 ARGB ATX Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-04-12T00:00:00.000Z"
+  },
+  {
+    "id": 1037,
+    "slug": "gigabyte-c102-glass-beyaz-matx-kasa",
+    "name": "GIGABYTE C102 GLASS Beyaz mATX Kasa",
+    "brandSlug": "gigabyte",
+    "categorySlug": "bilgisayar-kasalari",
+    "price": 1599,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 41,
+    "rating": 3.7,
+    "reviewCount": 263,
+    "soldCount": 1883,
+    "images": [
+      "/images/products/bilgisayar-kasalari-1.svg",
+      "/images/products/bilgisayar-kasalari-2.svg",
+      "/images/products/bilgisayar-kasalari-3.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Form Faktörü": "mATX",
+      "Renk": "Beyaz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [],
+    "description": "GIGABYTE C102 GLASS Beyaz mATX Kasa, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-05-28T00:00:00.000Z"
+  },
+  {
+    "id": 1038,
+    "slug": "nzxt-kraken-240-rgb-240mm-sivi-sogutucu",
+    "name": "NZXT Kraken 240 RGB 240mm Sıvı Soğutucu",
+    "brandSlug": "nzxt",
+    "categorySlug": "islemci-sogutucular",
+    "price": 4499,
+    "oldPrice": 5169,
+    "cartPrice": 4274,
+    "stock": 42,
+    "rating": 5,
+    "reviewCount": 363,
+    "soldCount": 171,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg"
+    ],
+    "specs": {
+      "Marka": "NZXT",
+      "Soğutma Tipi": "Sıvı",
+      "Radyatör Boyutu": "240mm",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "NZXT Kraken 240 RGB 240mm Sıvı Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+    "id": 1039,
+    "slug": "corsair-icue-link-h150i-rgb-360mm-sivi-sogutucu",
+    "name": "CORSAIR iCUE LINK H150i RGB 360mm Sıvı Soğutucu",
+    "brandSlug": "corsair",
+    "categorySlug": "islemci-sogutucular",
+    "price": 7499,
+    "oldPrice": 9149,
+    "cartPrice": null,
+    "stock": 47,
+    "rating": 4.7,
+    "reviewCount": 328,
+    "soldCount": 2721,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg",
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Soğutma Tipi": "Sıvı",
+      "Radyatör Boyutu": "360mm",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "A115 Çift Fanlı Hava",
+        "productId": 1044,
+        "priceDiff": -4200
+      }
+    ],
+    "description": "CORSAIR iCUE LINK H150i RGB 360mm Sıvı Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-04-21T00:00:00.000Z"
+  },
+  {
+    "id": 1040,
+    "slug": "msi-mag-coreliquid-a13-360-argb-sivi-sogutucu",
+    "name": "MSI MAG CORELIQUID A13 360 ARGB Sıvı Soğutucu",
+    "brandSlug": "msi",
+    "categorySlug": "islemci-sogutucular",
+    "price": 3999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 15,
+    "rating": 4.4,
+    "reviewCount": 159,
+    "soldCount": 1407,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg",
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Soğutma Tipi": "Sıvı",
+      "Radyatör Boyutu": "360mm",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "MSI MAG CORELIQUID A13 360 ARGB Sıvı Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-09-19T00:00:00.000Z"
+  },
+  {
+    "id": 1041,
+    "slug": "gamepower-ice-storm-120-argb-hava-sogutucu",
+    "name": "GamePower Ice Storm 120 ARGB Hava Soğutucu",
+    "brandSlug": "gamepower",
+    "categorySlug": "islemci-sogutucular",
+    "price": 599,
+    "oldPrice": 699,
+    "cartPrice": null,
+    "stock": 14,
+    "rating": 4.5,
+    "reviewCount": 218,
+    "soldCount": 2600,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg",
+      "/images/products/islemci-sogutucular-1.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Soğutma Tipi": "Hava",
+      "Radyatör Boyutu": "Yok",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "description": "GamePower Ice Storm 120 ARGB Hava Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-12-24T00:00:00.000Z"
+  },
+  {
+    "id": 1042,
+    "slug": "asus-rog-strix-lc-iii-360-argb-sivi-sogutucu",
+    "name": "ASUS ROG STRIX LC III 360 ARGB Sıvı Soğutucu",
+    "brandSlug": "asus",
+    "categorySlug": "islemci-sogutucular",
+    "price": 8499,
+    "oldPrice": 9599,
+    "cartPrice": null,
+    "stock": 24,
+    "rating": 4.4,
+    "reviewCount": 357,
+    "soldCount": 694,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg",
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Soğutma Tipi": "Sıvı",
+      "Radyatör Boyutu": "360mm",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [],
+    "description": "ASUS ROG STRIX LC III 360 ARGB Sıvı Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+    "id": 1043,
+    "slug": "gigabyte-gaming-120-hava-sogutucu",
+    "name": "GIGABYTE GAMING 120 Hava Soğutucu",
+    "brandSlug": "gigabyte",
+    "categorySlug": "islemci-sogutucular",
+    "price": 549,
+    "oldPrice": 659,
+    "cartPrice": null,
+    "stock": 43,
+    "rating": 4.4,
+    "reviewCount": 64,
+    "soldCount": 2916,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg",
+      "/images/products/islemci-sogutucular-1.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Soğutma Tipi": "Hava",
+      "Radyatör Boyutu": "Yok",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "GIGABYTE GAMING 120 Hava Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-07-05T00:00:00.000Z"
+  },
+  {
+    "id": 1044,
+    "slug": "corsair-a115-cift-fanli-hava-sogutucu",
+    "name": "CORSAIR A115 Çift Fanlı Hava Soğutucu",
+    "brandSlug": "corsair",
+    "categorySlug": "islemci-sogutucular",
+    "price": 3299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 2,
+    "rating": 3.7,
+    "reviewCount": 187,
+    "soldCount": 1557,
+    "images": [
+      "/images/products/islemci-sogutucular-1.svg",
+      "/images/products/islemci-sogutucular-2.svg",
+      "/images/products/islemci-sogutucular-3.svg",
+      "/images/products/islemci-sogutucular-1.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Soğutma Tipi": "Hava",
+      "Radyatör Boyutu": "Yok",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "sinirli-stok"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "iCUE LINK H150i RGB",
+        "productId": 1039,
+        "priceDiff": 4200
+      }
+    ],
+    "description": "CORSAIR A115 Çift Fanlı Hava Soğutucu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  },
+  {
+    "id": 1045,
+    "slug": "corsair-rm750e-750w-80-gold-full-moduler-psu",
+    "name": "CORSAIR RM750e 750W 80+ Gold Full Modüler PSU",
+    "brandSlug": "corsair",
+    "categorySlug": "powersupply",
+    "price": 3799,
+    "oldPrice": 4749,
+    "cartPrice": null,
+    "stock": 52,
+    "rating": 4.2,
+    "reviewCount": 34,
+    "soldCount": 1560,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg",
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Güç": "750W",
+      "Sertifika": "80+ Gold",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "RM850x 850W 80+ Gold",
+        "productId": 1046,
+        "priceDiff": 1200
+      }
+    ],
+    "description": "CORSAIR RM750e 750W 80+ Gold Full Modüler PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 1046,
+    "slug": "corsair-rm850x-850w-80-gold-full-moduler-psu",
+    "name": "CORSAIR RM850x 850W 80+ Gold Full Modüler PSU",
+    "brandSlug": "corsair",
+    "categorySlug": "powersupply",
+    "price": 4999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 53,
+    "rating": 4.8,
+    "reviewCount": 45,
+    "soldCount": 408,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg",
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Güç": "850W",
+      "Sertifika": "80+ Gold",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "RM750e 750W 80+ Gold",
+        "productId": 1045,
+        "priceDiff": -1200
+      }
+    ],
+    "description": "CORSAIR RM850x 850W 80+ Gold Full Modüler PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-03-05T00:00:00.000Z"
+  },
+  {
+    "id": 1047,
+    "slug": "msi-mag-a650bn-650w-80-bronze-psu",
+    "name": "MSI MAG A650BN 650W 80+ Bronze PSU",
+    "brandSlug": "msi",
+    "categorySlug": "powersupply",
+    "price": 1999,
+    "oldPrice": 2339,
+    "cartPrice": null,
+    "stock": 18,
+    "rating": 5,
+    "reviewCount": 65,
+    "soldCount": 689,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg",
+      "/images/products/powersupply-1.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Güç": "650W",
+      "Sertifika": "80+ Bronze",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [],
+    "description": "MSI MAG A650BN 650W 80+ Bronze PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+    "id": 1048,
+    "slug": "asus-rog-thor-1000w-80-platinum-full-moduler-psu",
+    "name": "ASUS ROG THOR 1000W 80+ Platinum Full Modüler PSU",
+    "brandSlug": "asus",
+    "categorySlug": "powersupply",
+    "price": 11999,
+    "oldPrice": 14039,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4.9,
+    "reviewCount": 208,
+    "soldCount": 2912,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Güç": "1000W",
+      "Sertifika": "80+ Platinum",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [],
+    "description": "ASUS ROG THOR 1000W 80+ Platinum Full Modüler PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "id": 1049,
+    "slug": "gigabyte-p550b-550w-80-bronze-psu",
+    "name": "GIGABYTE P550B 550W 80+ Bronze PSU",
+    "brandSlug": "gigabyte",
+    "categorySlug": "powersupply",
+    "price": 1599,
+    "oldPrice": null,
+    "cartPrice": 1519,
+    "stock": 0,
+    "rating": 4.1,
+    "reviewCount": 41,
+    "soldCount": 1603,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg",
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Güç": "550W",
+      "Sertifika": "80+ Bronze",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "cok-satan"
+    ],
+    "variants": [],
+    "description": "GIGABYTE P550B 550W 80+ Bronze PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": 1050,
+    "slug": "gamepower-gp-650-650w-80-bronze-psu",
+    "name": "GamePower GP-650 650W 80+ Bronze PSU",
+    "brandSlug": "gamepower",
+    "categorySlug": "powersupply",
+    "price": 1399,
+    "oldPrice": 1539,
+    "cartPrice": null,
+    "stock": 45,
+    "rating": 4.3,
+    "reviewCount": 233,
+    "soldCount": 982,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg",
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Güç": "650W",
+      "Sertifika": "80+ Bronze",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "GamePower GP-650 650W 80+ Bronze PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": 1051,
+    "slug": "nzxt-c1200-1200w-80-gold-atx-3-1-psu",
+    "name": "NZXT C1200 1200W 80+ Gold ATX 3.1 PSU",
+    "brandSlug": "nzxt",
+    "categorySlug": "powersupply",
+    "price": 7999,
+    "oldPrice": 9599,
+    "cartPrice": null,
+    "stock": 43,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "soldCount": 2406,
+    "images": [
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg",
+      "/images/products/powersupply-3.svg",
+      "/images/products/powersupply-1.svg",
+      "/images/products/powersupply-2.svg"
+    ],
+    "specs": {
+      "Marka": "NZXT",
+      "Güç": "1200W",
+      "Sertifika": "80+ Gold",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "NZXT C1200 1200W 80+ Gold ATX 3.1 PSU, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-07-26T00:00:00.000Z"
+  },
+  {
+    "id": 1052,
+    "slug": "samsung-990-pro-1tb-nvme-m-2-ssd",
+    "name": "Samsung 990 PRO 1TB NVMe M.2 SSD",
+    "brandSlug": "samsung",
+    "categorySlug": "ssd",
+    "price": 4299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 35,
+    "rating": 3.9,
+    "reviewCount": 159,
+    "soldCount": 19,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg"
+    ],
+    "specs": {
+      "Marka": "Samsung",
+      "Kapasite": "1TB",
+      "Arayüz": "NVMe PCIe 4.0",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "990 EVO Plus 2TB",
+        "productId": 1053,
+        "priceDiff": 1700
+      },
+      {
+        "group": "Model",
+        "label": "870 EVO 500GB 2.5\"",
+        "productId": 1057,
+        "priceDiff": -2300
+      }
+    ],
+    "description": "Samsung 990 PRO 1TB NVMe M.2 SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+    "id": 1053,
+    "slug": "samsung-990-evo-plus-2tb-nvme-m-2-ssd",
+    "name": "Samsung 990 EVO Plus 2TB NVMe M.2 SSD",
+    "brandSlug": "samsung",
+    "categorySlug": "ssd",
+    "price": 5999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 13,
+    "rating": 3.9,
+    "reviewCount": 253,
+    "soldCount": 2375,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg",
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg"
+    ],
+    "specs": {
+      "Marka": "Samsung",
+      "Kapasite": "2TB",
+      "Arayüz": "NVMe PCIe 4.0",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "990 PRO 1TB NVMe",
+        "productId": 1052,
+        "priceDiff": -1700
+      },
+      {
+        "group": "Model",
+        "label": "870 EVO 500GB 2.5\"",
+        "productId": 1057,
+        "priceDiff": -4000
+      }
+    ],
+    "description": "Samsung 990 EVO Plus 2TB NVMe M.2 SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-08-21T00:00:00.000Z"
+  },
+  {
+    "id": 1054,
+    "slug": "kingston-nv3-1tb-nvme-m-2-ssd",
+    "name": "Kingston NV3 1TB NVMe M.2 SSD",
+    "brandSlug": "kingston",
+    "categorySlug": "ssd",
+    "price": 2199,
+    "oldPrice": 2699,
+    "cartPrice": 2089,
+    "stock": 43,
+    "rating": 4.2,
+    "reviewCount": 193,
+    "soldCount": 1590,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg",
+      "/images/products/ssd-1.svg"
+    ],
+    "specs": {
+      "Marka": "Kingston",
+      "Kapasite": "1TB",
+      "Arayüz": "NVMe PCIe 4.0",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "A400 480GB 2.5\" SATA",
+        "productId": 1055,
+        "priceDiff": -1000
+      }
+    ],
+    "description": "Kingston NV3 1TB NVMe M.2 SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+    "id": 1055,
+    "slug": "kingston-a400-480gb-2-5-sata-ssd",
+    "name": "Kingston A400 480GB 2.5\" SATA SSD",
+    "brandSlug": "kingston",
+    "categorySlug": "ssd",
+    "price": 1199,
+    "oldPrice": null,
+    "cartPrice": 1139,
+    "stock": 26,
+    "rating": 3.8,
+    "reviewCount": 99,
+    "soldCount": 395,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg",
+      "/images/products/ssd-1.svg"
+    ],
+    "specs": {
+      "Marka": "Kingston",
+      "Kapasite": "480GB",
+      "Arayüz": "SATA",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "NV3 1TB NVMe M.2",
+        "productId": 1054,
+        "priceDiff": 1000
+      }
+    ],
+    "description": "Kingston A400 480GB 2.5\" SATA SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-09-26T00:00:00.000Z"
+  },
+  {
+    "id": 1056,
+    "slug": "corsair-mp700-pro-2tb-nvme-gen5-ssd",
+    "name": "CORSAIR MP700 PRO 2TB NVMe Gen5 SSD",
+    "brandSlug": "corsair",
+    "categorySlug": "ssd",
+    "price": 9999,
+    "oldPrice": 11099,
+    "cartPrice": 9499,
+    "stock": 0,
+    "rating": 3.8,
+    "reviewCount": 144,
+    "soldCount": 2360,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg",
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Kapasite": "2TB",
+      "Arayüz": "NVMe PCIe 5.0",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "CORSAIR MP700 PRO 2TB NVMe Gen5 SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": 1057,
+    "slug": "samsung-870-evo-500gb-2-5-sata-ssd",
+    "name": "Samsung 870 EVO 500GB 2.5\" SATA SSD",
+    "brandSlug": "samsung",
+    "categorySlug": "ssd",
+    "price": 1999,
+    "oldPrice": 2279,
+    "cartPrice": null,
+    "stock": 23,
+    "rating": 5,
+    "reviewCount": 175,
+    "soldCount": 1216,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg"
+    ],
+    "specs": {
+      "Marka": "Samsung",
+      "Kapasite": "500GB",
+      "Arayüz": "SATA",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "990 PRO 1TB NVMe",
+        "productId": 1052,
+        "priceDiff": 2300
+      },
+      {
+        "group": "Model",
+        "label": "990 EVO Plus 2TB",
+        "productId": 1053,
+        "priceDiff": 4000
+      }
+    ],
+    "description": "Samsung 870 EVO 500GB 2.5\" SATA SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-02-18T00:00:00.000Z"
+  },
+  {
+    "id": 1058,
+    "slug": "gigabyte-aorus-gen4-7300-1tb-nvme-ssd",
+    "name": "GIGABYTE AORUS Gen4 7300 1TB NVMe SSD",
+    "brandSlug": "gigabyte",
+    "categorySlug": "ssd",
+    "price": 3499,
+    "oldPrice": 4159,
+    "cartPrice": null,
+    "stock": 60,
+    "rating": 4.6,
+    "reviewCount": 348,
+    "soldCount": 378,
+    "images": [
+      "/images/products/ssd-1.svg",
+      "/images/products/ssd-2.svg",
+      "/images/products/ssd-3.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Kapasite": "1TB",
+      "Arayüz": "NVMe PCIe 4.0",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "GIGABYTE AORUS Gen4 7300 1TB NVMe SSD, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+    "id": 1059,
+    "slug": "lenovo-loq-15ahp9-ryzen-7-8845hs-rtx-4060-16gb-512gb-15-6-gaming-notebook",
+    "name": "Lenovo LOQ 15AHP9 Ryzen 7 8845HS RTX 4060 16GB 512GB 15.6\" Gaming Notebook",
+    "brandSlug": "lenovo",
+    "categorySlug": "notebook",
+    "price": 44999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 9,
+    "rating": 3.9,
+    "reviewCount": 214,
+    "soldCount": 830,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg",
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg"
+    ],
+    "specs": {
+      "Marka": "Lenovo",
+      "İşlemci": "Ryzen 7",
+      "Ekran Kartı": "RTX 4060",
+      "Ekran Boyutu": "15.6\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "LOQ Essential Core i5",
+        "productId": 1060,
+        "priceDiff": -12000
+      }
+    ],
+    "description": "Lenovo LOQ 15AHP9 Ryzen 7 8845HS RTX 4060 16GB 512GB 15.6\" Gaming Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+    "id": 1060,
+    "slug": "lenovo-loq-essential-core-i5-rtx-3050-16gb-512gb-15-6-notebook",
+    "name": "Lenovo LOQ Essential Core i5 RTX 3050 16GB 512GB 15.6\" Notebook",
+    "brandSlug": "lenovo",
+    "categorySlug": "notebook",
+    "price": 32999,
+    "oldPrice": 40919,
+    "cartPrice": null,
+    "stock": 9,
+    "rating": 4.2,
+    "reviewCount": 300,
+    "soldCount": 180,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg",
+      "/images/products/notebook-1.svg"
+    ],
+    "specs": {
+      "Marka": "Lenovo",
+      "İşlemci": "Core i5",
+      "Ekran Kartı": "RTX 3050",
+      "Ekran Boyutu": "15.6\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "LOQ 15AHP9 Ryzen 7",
+        "productId": 1059,
+        "priceDiff": 12000
+      }
+    ],
+    "description": "Lenovo LOQ Essential Core i5 RTX 3050 16GB 512GB 15.6\" Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-07-10T00:00:00.000Z"
+  },
+  {
+    "id": 1061,
+    "slug": "msi-katana-15-core-i7-rtx-5060-16gb-1tb-15-6-gaming-notebook",
+    "name": "MSI Katana 15 Core i7 RTX 5060 16GB 1TB 15.6\" Gaming Notebook",
+    "brandSlug": "msi",
+    "categorySlug": "notebook",
+    "price": 54999,
+    "oldPrice": 67099,
+    "cartPrice": 52249,
+    "stock": 0,
+    "rating": 3.9,
+    "reviewCount": 194,
+    "soldCount": 2475,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg",
+      "/images/products/notebook-1.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "İşlemci": "Core i7",
+      "Ekran Kartı": "RTX 5060",
+      "Ekran Boyutu": "15.6\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Thin 15 Core i5",
+        "productId": 1065,
+        "priceDiff": -18000
+      }
+    ],
+    "description": "MSI Katana 15 Core i7 RTX 5060 16GB 1TB 15.6\" Gaming Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": 1062,
+    "slug": "asus-tuf-gaming-a16-ryzen-7-rtx-5070-32gb-1tb-16-notebook",
+    "name": "ASUS TUF Gaming A16 Ryzen 7 RTX 5070 32GB 1TB 16\" Notebook",
+    "brandSlug": "asus",
+    "categorySlug": "notebook",
+    "price": 69999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 8,
+    "rating": 4.8,
+    "reviewCount": 398,
+    "soldCount": 2016,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg",
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "İşlemci": "Ryzen 7",
+      "Ekran Kartı": "RTX 5070",
+      "Ekran Boyutu": "16\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "ROG Strix G18 Core",
+        "productId": 1063,
+        "priceDiff": 60000
+      }
+    ],
+    "description": "ASUS TUF Gaming A16 Ryzen 7 RTX 5070 32GB 1TB 16\" Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 1063,
+    "slug": "asus-rog-strix-g18-core-ultra-9-rtx-5080-32gb-2tb-18-notebook",
+    "name": "ASUS ROG Strix G18 Core Ultra 9 RTX 5080 32GB 2TB 18\" Notebook",
+    "brandSlug": "asus",
+    "categorySlug": "notebook",
+    "price": 129999,
+    "oldPrice": null,
+    "cartPrice": 123499,
+    "stock": 29,
+    "rating": 3.7,
+    "reviewCount": 36,
+    "soldCount": 2616,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "İşlemci": "Core Ultra 9",
+      "Ekran Kartı": "RTX 5080",
+      "Ekran Boyutu": "18\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "TUF Gaming A16 Ryzen",
+        "productId": 1062,
+        "priceDiff": -60000
+      }
+    ],
+    "description": "ASUS ROG Strix G18 Core Ultra 9 RTX 5080 32GB 2TB 18\" Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-05-17T00:00:00.000Z"
+  },
+  {
+    "id": 1064,
+    "slug": "gigabyte-g6-core-i7-rtx-4060-16gb-1tb-16-notebook",
+    "name": "GIGABYTE G6 Core i7 RTX 4060 16GB 1TB 16\" Notebook",
+    "brandSlug": "gigabyte",
+    "categorySlug": "notebook",
+    "price": 47999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 11,
+    "rating": 4.9,
+    "reviewCount": 71,
+    "soldCount": 1629,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "İşlemci": "Core i7",
+      "Ekran Kartı": "RTX 4060",
+      "Ekran Boyutu": "16\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "GIGABYTE G6 Core i7 RTX 4060 16GB 1TB 16\" Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+    "id": 1065,
+    "slug": "msi-thin-15-core-i5-rtx-4050-16gb-512gb-15-6-notebook",
+    "name": "MSI Thin 15 Core i5 RTX 4050 16GB 512GB 15.6\" Notebook",
+    "brandSlug": "msi",
+    "categorySlug": "notebook",
+    "price": 36999,
+    "oldPrice": 43289,
+    "cartPrice": null,
+    "stock": 46,
+    "rating": 4.6,
+    "reviewCount": 390,
+    "soldCount": 1939,
+    "images": [
+      "/images/products/notebook-1.svg",
+      "/images/products/notebook-2.svg",
+      "/images/products/notebook-3.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "İşlemci": "Core i5",
+      "Ekran Kartı": "RTX 4050",
+      "Ekran Boyutu": "15.6\"",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Katana 15 Core i7",
+        "productId": 1061,
+        "priceDiff": 18000
+      }
+    ],
+    "description": "MSI Thin 15 Core i5 RTX 4050 16GB 512GB 15.6\" Notebook, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-06-25T00:00:00.000Z"
+  },
+  {
+    "id": 1066,
+    "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
+    "name": "DRAGON-5060 V21 Core Ultra 5 225F RTX 5060 16GB 500GB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 39999,
+    "oldPrice": null,
+    "cartPrice": 37999,
+    "stock": 48,
+    "rating": 4.5,
+    "reviewCount": 373,
+    "soldCount": 2552,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Core Ultra 5",
+      "Ekran Kartı": "RTX 5060",
+      "RAM": "16GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V16 Ryzen 5 7500F",
+        "productId": 1067,
+        "priceDiff": 10000
+      },
+      {
+        "group": "Model",
+        "label": "V10 Core i5-14400F RTX",
+        "productId": 1068,
+        "priceDiff": -12000
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D RTX",
+        "productId": 1069,
+        "priceDiff": 45000
+      }
+    ],
+    "description": "DRAGON-5060 V21 Core Ultra 5 225F RTX 5060 16GB 500GB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "id": 1067,
+    "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
+    "name": "THUNDER-5060T V16 Ryzen 5 7500F RTX 5060 Ti 32GB 1TB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 49999,
+    "oldPrice": null,
+    "cartPrice": 47499,
+    "stock": 32,
+    "rating": 4.9,
+    "reviewCount": 116,
+    "soldCount": 2447,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg",
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Ryzen 5",
+      "Ekran Kartı": "RTX 5060 Ti",
+      "RAM": "32GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V21 Core Ultra 5",
+        "productId": 1066,
+        "priceDiff": -10000
+      },
+      {
+        "group": "Model",
+        "label": "V10 Core i5-14400F RTX",
+        "productId": 1068,
+        "priceDiff": -22000
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D RTX",
+        "productId": 1069,
+        "priceDiff": 35000
+      }
+    ],
+    "description": "THUNDER-5060T V16 Ryzen 5 7500F RTX 5060 Ti 32GB 1TB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+    "id": 1068,
+    "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
+    "name": "PHOENIX-3050 V10 Core i5-14400F RTX 3050 16GB 500GB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 27999,
+    "oldPrice": 33599,
+    "cartPrice": null,
+    "stock": 58,
+    "rating": 4.9,
+    "reviewCount": 401,
+    "soldCount": 1870,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg",
+      "/images/products/gaming-pc-1.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Core i5",
+      "Ekran Kartı": "RTX 3050",
+      "RAM": "16GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V21 Core Ultra 5",
+        "productId": 1066,
+        "priceDiff": 12000
+      },
+      {
+        "group": "Model",
+        "label": "V16 Ryzen 5 7500F",
+        "productId": 1067,
+        "priceDiff": 22000
+      },
+      {
+        "group": "Model",
+        "label": "Ryzen 7 7800X3D RTX",
+        "productId": 1069,
+        "priceDiff": 57000
+      }
+    ],
+    "description": "PHOENIX-3050 V10 Core i5-14400F RTX 3050 16GB 500GB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-05-25T00:00:00.000Z"
+  },
+  {
+    "id": 1069,
+    "slug": "kaiser-27-ryzen-7-7800x3d-rtx-5070-ti-32gb-2tb-gaming-pc",
+    "name": "KAISER-27 Ryzen 7 7800X3D RTX 5070 Ti 32GB 2TB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 84999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 48,
+    "rating": 4.4,
+    "reviewCount": 406,
+    "soldCount": 1065,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Ryzen 7",
+      "Ekran Kartı": "RTX 5070 Ti",
+      "RAM": "32GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V21 Core Ultra 5",
+        "productId": 1066,
+        "priceDiff": -45000
+      },
+      {
+        "group": "Model",
+        "label": "V16 Ryzen 5 7500F",
+        "productId": 1067,
+        "priceDiff": -35000
+      },
+      {
+        "group": "Model",
+        "label": "V10 Core i5-14400F RTX",
+        "productId": 1068,
+        "priceDiff": -57000
+      }
+    ],
+    "description": "KAISER-27 Ryzen 7 7800X3D RTX 5070 Ti 32GB 2TB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-08-22T00:00:00.000Z"
+  },
+  {
+    "id": 1070,
+    "slug": "thunder-5090-ryzen-9-9950x-rtx-5090-64gb-4tb-gaming-pc",
+    "name": "THUNDER-5090 Ryzen 9 9950X RTX 5090 64GB 4TB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 219999,
+    "oldPrice": 252999,
+    "cartPrice": 208999,
+    "stock": 37,
+    "rating": 4.1,
+    "reviewCount": 289,
+    "soldCount": 2139,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg",
+      "/images/products/gaming-pc-1.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Ryzen 9",
+      "Ekran Kartı": "RTX 5090",
+      "RAM": "64GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V21 Core Ultra 5",
+        "productId": 1066,
+        "priceDiff": -180000
+      },
+      {
+        "group": "Model",
+        "label": "V16 Ryzen 5 7500F",
+        "productId": 1067,
+        "priceDiff": -170000
+      },
+      {
+        "group": "Model",
+        "label": "V10 Core i5-14400F RTX",
+        "productId": 1068,
+        "priceDiff": -192000
+      }
+    ],
+    "description": "THUNDER-5090 Ryzen 9 9950X RTX 5090 64GB 4TB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-01-09T00:00:00.000Z"
+  },
+  {
+    "id": 1071,
+    "slug": "radeon-omega-ryzen-7-9700x-rx-9070-xt-32gb-2tb-gaming-pc",
+    "name": "RADEON-OMEGA Ryzen 7 9700X RX 9070 XT 32GB 2TB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 74999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 51,
+    "rating": 4.1,
+    "reviewCount": 227,
+    "soldCount": 1878,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg",
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Ryzen 7",
+      "Ekran Kartı": "RX 9070 XT",
+      "RAM": "32GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V21 Core Ultra 5",
+        "productId": 1066,
+        "priceDiff": -35000
+      },
+      {
+        "group": "Model",
+        "label": "V16 Ryzen 5 7500F",
+        "productId": 1067,
+        "priceDiff": -25000
+      },
+      {
+        "group": "Model",
+        "label": "V10 Core i5-14400F RTX",
+        "productId": 1068,
+        "priceDiff": -47000
+      }
+    ],
+    "description": "RADEON-OMEGA Ryzen 7 9700X RX 9070 XT 32GB 2TB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-13T00:00:00.000Z"
+  },
+  {
+    "id": 1072,
+    "slug": "asgard-core-ultra-7-265k-rtx-5080-32gb-2tb-gaming-pc",
+    "name": "ASGARD Core Ultra 7 265K RTX 5080 32GB 2TB Gaming PC",
+    "brandSlug": "gamepower",
+    "categorySlug": "gaming-pc",
+    "price": 119999,
+    "oldPrice": 137999,
+    "cartPrice": null,
+    "stock": 30,
+    "rating": 3.7,
+    "reviewCount": 385,
+    "soldCount": 2904,
+    "images": [
+      "/images/products/gaming-pc-1.svg",
+      "/images/products/gaming-pc-2.svg",
+      "/images/products/gaming-pc-3.svg",
+      "/images/products/gaming-pc-1.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "İşlemci": "Core Ultra 7",
+      "Ekran Kartı": "RTX 5080",
+      "RAM": "32GB",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "V21 Core Ultra 5",
+        "productId": 1066,
+        "priceDiff": -80000
+      },
+      {
+        "group": "Model",
+        "label": "V16 Ryzen 5 7500F",
+        "productId": 1067,
+        "priceDiff": -70000
+      },
+      {
+        "group": "Model",
+        "label": "V10 Core i5-14400F RTX",
+        "productId": 1068,
+        "priceDiff": -92000
+      }
+    ],
+    "description": "ASGARD Core Ultra 7 265K RTX 5080 32GB 2TB Gaming PC, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": 1073,
+    "slug": "aoc-25g50z-24-5-240hz-0-5ms-fast-ips-gaming-monitor",
+    "name": "AOC 25G50Z 24.5\" 240Hz 0.5ms Fast IPS Gaming Monitör",
+    "brandSlug": "aoc",
+    "categorySlug": "monitor",
+    "price": 6499,
+    "oldPrice": 7149,
+    "cartPrice": null,
+    "stock": 16,
+    "rating": 4.7,
+    "reviewCount": 250,
+    "soldCount": 2627,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg"
+    ],
+    "specs": {
+      "Marka": "AOC",
+      "Ekran Boyutu": "24.5\"",
+      "Yenileme Hızı": "240Hz",
+      "Panel Tipi": "IPS",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "CQ32G3SE 31.5\" 165Hz Curved",
+        "productId": 1079,
+        "priceDiff": 2000
+      }
+    ],
+    "description": "AOC 25G50Z 24.5\" 240Hz 0.5ms Fast IPS Gaming Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-02-28T00:00:00.000Z"
+  },
+  {
+    "id": 1074,
+    "slug": "msi-mag-245f-x24-24-5-240hz-rapid-ips-gaming-monitor",
+    "name": "MSI MAG 245F X24 24.5\" 240Hz Rapid IPS Gaming Monitör",
+    "brandSlug": "msi",
+    "categorySlug": "monitor",
+    "price": 5999,
+    "oldPrice": 6719,
+    "cartPrice": null,
+    "stock": 35,
+    "rating": 3.9,
+    "reviewCount": 112,
+    "soldCount": 115,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg",
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Ekran Boyutu": "24.5\"",
+      "Yenileme Hızı": "240Hz",
+      "Panel Tipi": "IPS",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "MAG 272F X24 27\"",
+        "productId": 1075,
+        "priceDiff": 1500
+      }
+    ],
+    "description": "MSI MAG 245F X24 24.5\" 240Hz Rapid IPS Gaming Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-06-15T00:00:00.000Z"
+  },
+  {
+    "id": 1075,
+    "slug": "msi-mag-272f-x24-27-240hz-rapid-ips-gaming-monitor",
+    "name": "MSI MAG 272F X24 27\" 240Hz Rapid IPS Gaming Monitör",
+    "brandSlug": "msi",
+    "categorySlug": "monitor",
+    "price": 7499,
+    "oldPrice": 8699,
+    "cartPrice": null,
+    "stock": 4,
+    "rating": 4.3,
+    "reviewCount": 23,
+    "soldCount": 996,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg",
+      "/images/products/monitor-1.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Ekran Boyutu": "27\"",
+      "Yenileme Hızı": "240Hz",
+      "Panel Tipi": "IPS",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "sinirli-stok"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "MAG 245F X24 24.5\"",
+        "productId": 1074,
+        "priceDiff": -1500
+      }
+    ],
+    "description": "MSI MAG 272F X24 27\" 240Hz Rapid IPS Gaming Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-03-24T00:00:00.000Z"
+  },
+  {
+    "id": 1076,
+    "slug": "asus-rog-strix-xg27acs-27-180hz-qhd-fast-ips-monitor",
+    "name": "ASUS ROG Strix XG27ACS 27\" 180Hz QHD Fast IPS Monitör",
+    "brandSlug": "asus",
+    "categorySlug": "monitor",
+    "price": 10999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4.5,
+    "reviewCount": 355,
+    "soldCount": 1061,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg",
+      "/images/products/monitor-1.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Ekran Boyutu": "27\"",
+      "Yenileme Hızı": "180Hz",
+      "Panel Tipi": "IPS",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "cok-satan"
+    ],
+    "variants": [],
+    "description": "ASUS ROG Strix XG27ACS 27\" 180Hz QHD Fast IPS Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-05T00:00:00.000Z"
+  },
+  {
+    "id": 1077,
+    "slug": "samsung-odyssey-g6-27-360hz-qhd-oled-monitor",
+    "name": "Samsung Odyssey G6 27\" 360Hz QHD OLED Monitör",
+    "brandSlug": "samsung",
+    "categorySlug": "monitor",
+    "price": 26999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 47,
+    "rating": 4.3,
+    "reviewCount": 296,
+    "soldCount": 1408,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg"
+    ],
+    "specs": {
+      "Marka": "Samsung",
+      "Ekran Boyutu": "27\"",
+      "Yenileme Hızı": "360Hz",
+      "Panel Tipi": "OLED",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "Samsung Odyssey G6 27\" 360Hz QHD OLED Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-03-17T00:00:00.000Z"
+  },
+  {
+    "id": 1078,
+    "slug": "gigabyte-g27q-27-170hz-qhd-ips-monitor",
+    "name": "GIGABYTE G27Q 27\" 170Hz QHD IPS Monitör",
+    "brandSlug": "gigabyte",
+    "categorySlug": "monitor",
+    "price": 7999,
+    "oldPrice": 9919,
+    "cartPrice": null,
+    "stock": 26,
+    "rating": 4.9,
+    "reviewCount": 387,
+    "soldCount": 1458,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg",
+      "/images/products/monitor-1.svg"
+    ],
+    "specs": {
+      "Marka": "GIGABYTE",
+      "Ekran Boyutu": "27\"",
+      "Yenileme Hızı": "170Hz",
+      "Panel Tipi": "IPS",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "GIGABYTE G27Q 27\" 170Hz QHD IPS Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": 1079,
+    "slug": "aoc-cq32g3se-31-5-165hz-curved-va-monitor",
+    "name": "AOC CQ32G3SE 31.5\" 165Hz Curved VA Monitör",
+    "brandSlug": "aoc",
+    "categorySlug": "monitor",
+    "price": 8499,
+    "oldPrice": null,
+    "cartPrice": 8074,
+    "stock": 55,
+    "rating": 4,
+    "reviewCount": 305,
+    "soldCount": 2754,
+    "images": [
+      "/images/products/monitor-1.svg",
+      "/images/products/monitor-2.svg",
+      "/images/products/monitor-3.svg"
+    ],
+    "specs": {
+      "Marka": "AOC",
+      "Ekran Boyutu": "31.5\"",
+      "Yenileme Hızı": "165Hz",
+      "Panel Tipi": "VA",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "25G50Z 24.5\" 240Hz 0.5ms",
+        "productId": 1073,
+        "priceDiff": -2000
+      }
+    ],
+    "description": "AOC CQ32G3SE 31.5\" 165Hz Curved VA Monitör, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-11-17T00:00:00.000Z"
+  },
+  {
+    "id": 1080,
+    "slug": "razer-huntsman-v3-pro-analog-optik-gaming-klavye",
+    "name": "Razer Huntsman V3 Pro Analog Optik Gaming Klavye",
+    "brandSlug": "razer",
+    "categorySlug": "klavye",
+    "price": 9999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 49,
+    "rating": 4.6,
+    "reviewCount": 299,
+    "soldCount": 1127,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg",
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg"
+    ],
+    "specs": {
+      "Marka": "Razer",
+      "Switch Tipi": "Optik",
+      "Bağlantı": "Kablolu",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "BlackWidow V4 75% Hot-Swap",
+        "productId": 1085,
+        "priceDiff": -3000
+      }
+    ],
+    "description": "Razer Huntsman V3 Pro Analog Optik Gaming Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": 1081,
+    "slug": "corsair-k55-rgb-pro-membran-gaming-klavye",
+    "name": "CORSAIR K55 RGB PRO Membran Gaming Klavye",
+    "brandSlug": "corsair",
+    "categorySlug": "klavye",
+    "price": 1299,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 12,
+    "rating": 4.6,
+    "reviewCount": 114,
+    "soldCount": 409,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Switch Tipi": "Membran",
+      "Bağlantı": "Kablolu",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "description": "CORSAIR K55 RGB PRO Membran Gaming Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+    "id": 1082,
+    "slug": "steelseries-apex-pro-tkl-gen-3-mekanik-klavye",
+    "name": "SteelSeries Apex Pro TKL Gen 3 Mekanik Klavye",
+    "brandSlug": "steelseries",
+    "categorySlug": "klavye",
+    "price": 8999,
+    "oldPrice": null,
+    "cartPrice": 8549,
+    "stock": 55,
+    "rating": 3.8,
+    "reviewCount": 76,
+    "soldCount": 2892,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg",
+      "/images/products/klavye-1.svg"
+    ],
+    "specs": {
+      "Marka": "SteelSeries",
+      "Switch Tipi": "Manyetik",
+      "Bağlantı": "Kablolu",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "SteelSeries Apex Pro TKL Gen 3 Mekanik Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": 1083,
+    "slug": "logitech-g-pro-x-tkl-lightspeed-kablosuz-mekanik-klavye",
+    "name": "Logitech G PRO X TKL Lightspeed Kablosuz Mekanik Klavye",
+    "brandSlug": "logitech",
+    "categorySlug": "klavye",
+    "price": 7499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 21,
+    "rating": 4,
+    "reviewCount": 27,
+    "soldCount": 2803,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg",
+      "/images/products/klavye-1.svg"
+    ],
+    "specs": {
+      "Marka": "Logitech",
+      "Switch Tipi": "Mekanik",
+      "Bağlantı": "Kablosuz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "Logitech G PRO X TKL Lightspeed Kablosuz Mekanik Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-06-23T00:00:00.000Z"
+  },
+  {
+    "id": 1084,
+    "slug": "gamepower-ogre-red-switch-mekanik-klavye",
+    "name": "GamePower Ogre Red Switch Mekanik Klavye",
+    "brandSlug": "gamepower",
+    "categorySlug": "klavye",
+    "price": 899,
+    "oldPrice": 1019,
+    "cartPrice": 854,
+    "stock": 34,
+    "rating": 4.9,
+    "reviewCount": 345,
+    "soldCount": 1585,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg",
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Switch Tipi": "Mekanik",
+      "Bağlantı": "Kablolu",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "GamePower Ogre Red Switch Mekanik Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "id": 1085,
+    "slug": "razer-blackwidow-v4-75-hot-swap-mekanik-klavye",
+    "name": "Razer BlackWidow V4 75% Hot-Swap Mekanik Klavye",
+    "brandSlug": "razer",
+    "categorySlug": "klavye",
+    "price": 6999,
+    "oldPrice": null,
+    "cartPrice": 6649,
+    "stock": 30,
+    "rating": 4.7,
+    "reviewCount": 291,
+    "soldCount": 2698,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg",
+      "/images/products/klavye-1.svg"
+    ],
+    "specs": {
+      "Marka": "Razer",
+      "Switch Tipi": "Mekanik",
+      "Bağlantı": "Kablolu",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Huntsman V3 Pro Analog",
+        "productId": 1080,
+        "priceDiff": 3000
+      }
+    ],
+    "description": "Razer BlackWidow V4 75% Hot-Swap Mekanik Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-03-28T00:00:00.000Z"
+  },
+  {
+    "id": 1086,
+    "slug": "asus-rog-azoth-kablosuz-mekanik-klavye",
+    "name": "ASUS ROG Azoth Kablosuz Mekanik Klavye",
+    "brandSlug": "asus",
+    "categorySlug": "klavye",
+    "price": 9499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 59,
+    "rating": 4.5,
+    "reviewCount": 125,
+    "soldCount": 1746,
+    "images": [
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg",
+      "/images/products/klavye-3.svg",
+      "/images/products/klavye-1.svg",
+      "/images/products/klavye-2.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Switch Tipi": "Mekanik",
+      "Bağlantı": "Kablosuz",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni",
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "ASUS ROG Azoth Kablosuz Mekanik Klavye, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-10-21T00:00:00.000Z"
+  },
+  {
+    "id": 1087,
+    "slug": "razer-deathadder-v4-pro-kablosuz-gaming-mouse",
+    "name": "Razer DeathAdder V4 Pro Kablosuz Gaming Mouse",
+    "brandSlug": "razer",
+    "categorySlug": "mouse",
+    "price": 6499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4.2,
+    "reviewCount": 38,
+    "soldCount": 859,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg"
+    ],
+    "specs": {
+      "Marka": "Razer",
+      "Bağlantı": "Kablosuz",
+      "DPI": "45000",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Viper V3 HyperSpeed Kablosuz",
+        "productId": 1093,
+        "priceDiff": -3500
+      }
+    ],
+    "description": "Razer DeathAdder V4 Pro Kablosuz Gaming Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-01-11T00:00:00.000Z"
+  },
+  {
+    "id": 1088,
+    "slug": "logitech-g-pro-x-superlight-2-kablosuz-mouse",
+    "name": "Logitech G PRO X SUPERLIGHT 2 Kablosuz Mouse",
+    "brandSlug": "logitech",
+    "categorySlug": "mouse",
+    "price": 5999,
+    "oldPrice": 6959,
+    "cartPrice": 5699,
+    "stock": 0,
+    "rating": 4.1,
+    "reviewCount": 70,
+    "soldCount": 2448,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg"
+    ],
+    "specs": {
+      "Marka": "Logitech",
+      "Bağlantı": "Kablosuz",
+      "DPI": "32000",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "G102 Lightsync RGB Kablolu",
+        "productId": 1090,
+        "priceDiff": -5400
+      }
+    ],
+    "description": "Logitech G PRO X SUPERLIGHT 2 Kablosuz Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-05-14T00:00:00.000Z"
+  },
+  {
+    "id": 1089,
+    "slug": "steelseries-rival-3-gen-2-kablosuz-mouse",
+    "name": "SteelSeries Rival 3 Gen 2 Kablosuz Mouse",
+    "brandSlug": "steelseries",
+    "categorySlug": "mouse",
+    "price": 1499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 3,
+    "rating": 4.3,
+    "reviewCount": 16,
+    "soldCount": 1233,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg"
+    ],
+    "specs": {
+      "Marka": "SteelSeries",
+      "Bağlantı": "Kablosuz",
+      "DPI": "8500",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan",
+      "sinirli-stok"
+    ],
+    "variants": [],
+    "description": "SteelSeries Rival 3 Gen 2 Kablosuz Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "id": 1090,
+    "slug": "logitech-g102-lightsync-rgb-kablolu-mouse",
+    "name": "Logitech G102 Lightsync RGB Kablolu Mouse",
+    "brandSlug": "logitech",
+    "categorySlug": "mouse",
+    "price": 599,
+    "oldPrice": 739,
+    "cartPrice": null,
+    "stock": 37,
+    "rating": 4.2,
+    "reviewCount": 364,
+    "soldCount": 535,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg"
+    ],
+    "specs": {
+      "Marka": "Logitech",
+      "Bağlantı": "Kablolu",
+      "DPI": "8000",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "G PRO X SUPERLIGHT",
+        "productId": 1088,
+        "priceDiff": 5400
+      }
+    ],
+    "description": "Logitech G102 Lightsync RGB Kablolu Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": 1091,
+    "slug": "corsair-m75-air-kablosuz-gaming-mouse",
+    "name": "CORSAIR M75 Air Kablosuz Gaming Mouse",
+    "brandSlug": "corsair",
+    "categorySlug": "mouse",
+    "price": 3499,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 56,
+    "rating": 4.2,
+    "reviewCount": 278,
+    "soldCount": 2193,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Bağlantı": "Kablosuz",
+      "DPI": "26000",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [],
+    "description": "CORSAIR M75 Air Kablosuz Gaming Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-02-14T00:00:00.000Z"
+  },
+  {
+    "id": 1092,
+    "slug": "gamepower-kaiju-rgb-kablolu-gaming-mouse",
+    "name": "GamePower Kaiju RGB Kablolu Gaming Mouse",
+    "brandSlug": "gamepower",
+    "categorySlug": "mouse",
+    "price": 399,
+    "oldPrice": 499,
+    "cartPrice": 379,
+    "stock": 1,
+    "rating": 4.4,
+    "reviewCount": 374,
+    "soldCount": 337,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Bağlantı": "Kablolu",
+      "DPI": "12000",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "sinirli-stok"
+    ],
+    "variants": [],
+    "description": "GamePower Kaiju RGB Kablolu Gaming Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-03-03T00:00:00.000Z"
+  },
+  {
+    "id": 1093,
+    "slug": "razer-viper-v3-hyperspeed-kablosuz-mouse",
+    "name": "Razer Viper V3 HyperSpeed Kablosuz Mouse",
+    "brandSlug": "razer",
+    "categorySlug": "mouse",
+    "price": 2999,
+    "oldPrice": 3629,
+    "cartPrice": 2849,
+    "stock": 38,
+    "rating": 3.8,
+    "reviewCount": 102,
+    "soldCount": 332,
+    "images": [
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg",
+      "/images/products/mouse-3.svg",
+      "/images/products/mouse-1.svg",
+      "/images/products/mouse-2.svg"
+    ],
+    "specs": {
+      "Marka": "Razer",
+      "Bağlantı": "Kablosuz",
+      "DPI": "30000",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "DeathAdder V4 Pro Kablosuz",
+        "productId": 1087,
+        "priceDiff": 3500
+      }
+    ],
+    "description": "Razer Viper V3 HyperSpeed Kablosuz Mouse, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+    "id": 1094,
+    "slug": "corsair-virtuoso-rgb-hi-fi-7-1-surround-kablosuz-gaming-kulaklik",
+    "name": "CORSAIR Virtuoso RGB Hi-Fi 7.1 Surround Kablosuz Gaming Kulaklık",
+    "brandSlug": "corsair",
+    "categorySlug": "kulaklik",
+    "price": 11820,
+    "oldPrice": 14659,
+    "cartPrice": 11229,
+    "stock": 0,
+    "rating": 4.5,
+    "reviewCount": 35,
+    "soldCount": 2045,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg",
+      "/images/products/kulaklik-1.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Bağlantı": "Kablosuz",
+      "Ses Teknolojisi": "7.1 Surround",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "CORSAIR Virtuoso RGB Hi-Fi 7.1 Surround Kablosuz Gaming Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-07-07T00:00:00.000Z"
+  },
+  {
+    "id": 1095,
+    "slug": "steelseries-arctis-nova-5-kablosuz-gaming-kulaklik",
+    "name": "SteelSeries Arctis Nova 5 Kablosuz Gaming Kulaklık",
+    "brandSlug": "steelseries",
+    "categorySlug": "kulaklik",
+    "price": 4999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 45,
+    "rating": 4.6,
+    "reviewCount": 34,
+    "soldCount": 137,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg"
+    ],
+    "specs": {
+      "Marka": "SteelSeries",
+      "Bağlantı": "Kablosuz",
+      "Ses Teknolojisi": "360° Uzamsal",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Arctis Nova 1 Kablolu",
+        "productId": 1098,
+        "priceDiff": -3400
+      }
+    ],
+    "description": "SteelSeries Arctis Nova 5 Kablosuz Gaming Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-05-02T00:00:00.000Z"
+  },
+  {
+    "id": 1096,
+    "slug": "razer-blackshark-v3-pro-kablosuz-gaming-kulaklik",
+    "name": "Razer BlackShark V3 Pro Kablosuz Gaming Kulaklık",
+    "brandSlug": "razer",
+    "categorySlug": "kulaklik",
+    "price": 8999,
+    "oldPrice": 10439,
+    "cartPrice": 8549,
+    "stock": 2,
+    "rating": 4.3,
+    "reviewCount": 298,
+    "soldCount": 823,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg",
+      "/images/products/kulaklik-1.svg"
+    ],
+    "specs": {
+      "Marka": "Razer",
+      "Bağlantı": "Kablosuz",
+      "Ses Teknolojisi": "THX Spatial",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava",
+      "sinirli-stok"
+    ],
+    "variants": [],
+    "description": "Razer BlackShark V3 Pro Kablosuz Gaming Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-03-21T00:00:00.000Z"
+  },
+  {
+    "id": 1097,
+    "slug": "logitech-g435-lightspeed-kablosuz-kulaklik",
+    "name": "Logitech G435 Lightspeed Kablosuz Kulaklık",
+    "brandSlug": "logitech",
+    "categorySlug": "kulaklik",
+    "price": 2299,
+    "oldPrice": null,
+    "cartPrice": 2184,
+    "stock": 27,
+    "rating": 4.2,
+    "reviewCount": 162,
+    "soldCount": 979,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg",
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg"
+    ],
+    "specs": {
+      "Marka": "Logitech",
+      "Bağlantı": "Kablosuz",
+      "Ses Teknolojisi": "Stereo",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [],
+    "description": "Logitech G435 Lightspeed Kablosuz Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-25T00:00:00.000Z"
+  },
+  {
+    "id": 1098,
+    "slug": "steelseries-arctis-nova-1-kablolu-kulaklik",
+    "name": "SteelSeries Arctis Nova 1 Kablolu Kulaklık",
+    "brandSlug": "steelseries",
+    "categorySlug": "kulaklik",
+    "price": 1599,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 45,
+    "rating": 4.1,
+    "reviewCount": 274,
+    "soldCount": 1197,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg"
+    ],
+    "specs": {
+      "Marka": "SteelSeries",
+      "Bağlantı": "Kablolu",
+      "Ses Teknolojisi": "Stereo",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Arctis Nova 5 Kablosuz",
+        "productId": 1095,
+        "priceDiff": 3400
+      }
+    ],
+    "description": "SteelSeries Arctis Nova 1 Kablolu Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-03-28T00:00:00.000Z"
+  },
+  {
+    "id": 1099,
+    "slug": "gamepower-mitra-7-1-rgb-kablolu-kulaklik",
+    "name": "GamePower Mitra 7.1 RGB Kablolu Kulaklık",
+    "brandSlug": "gamepower",
+    "categorySlug": "kulaklik",
+    "price": 699,
+    "oldPrice": 859,
+    "cartPrice": 664,
+    "stock": 60,
+    "rating": 4.8,
+    "reviewCount": 276,
+    "soldCount": 326,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg",
+      "/images/products/kulaklik-1.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Bağlantı": "Kablolu",
+      "Ses Teknolojisi": "7.1 Surround",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "yeni"
+    ],
+    "variants": [],
+    "description": "GamePower Mitra 7.1 RGB Kablolu Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-05-23T00:00:00.000Z"
+  },
+  {
+    "id": 1100,
+    "slug": "asus-rog-delta-ii-kablosuz-gaming-kulaklik",
+    "name": "ASUS ROG Delta II Kablosuz Gaming Kulaklık",
+    "brandSlug": "asus",
+    "categorySlug": "kulaklik",
+    "price": 6999,
+    "oldPrice": null,
+    "cartPrice": 6649,
+    "stock": 0,
+    "rating": 4.8,
+    "reviewCount": 246,
+    "soldCount": 987,
+    "images": [
+      "/images/products/kulaklik-1.svg",
+      "/images/products/kulaklik-2.svg",
+      "/images/products/kulaklik-3.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Bağlantı": "Kablosuz",
+      "Ses Teknolojisi": "7.1 Surround",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "ASUS ROG Delta II Kablosuz Gaming Kulaklık, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-03-20T00:00:00.000Z"
+  },
+  {
+    "id": 1101,
+    "slug": "gamepower-vesta-siyah-kumas-oyuncu-koltugu",
+    "name": "GamePower Vesta Siyah Kumaş Oyuncu Koltuğu",
+    "brandSlug": "gamepower",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 5499,
+    "oldPrice": 6159,
+    "cartPrice": null,
+    "stock": 25,
+    "rating": 3.6,
+    "reviewCount": 99,
+    "soldCount": 1499,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Renk": "Siyah",
+      "Malzeme": "Kumaş",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Fortress Beyaz Oyuncu Koltuğu",
+        "productId": 1106,
+        "priceDiff": -500
+      }
+    ],
+    "description": "GamePower Vesta Siyah Kumaş Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-03-21T00:00:00.000Z"
+  },
+  {
+    "id": 1102,
+    "slug": "corsair-tc100-relaxed-siyah-oyuncu-koltugu",
+    "name": "CORSAIR TC100 RELAXED Siyah Oyuncu Koltuğu",
+    "brandSlug": "corsair",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 7999,
+    "oldPrice": 9519,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4,
+    "reviewCount": 308,
+    "soldCount": 305,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg",
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Renk": "Siyah",
+      "Malzeme": "Deri",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "TC500 LUXE Gri Oyuncu",
+        "productId": 1107,
+        "priceDiff": 7000
+      }
+    ],
+    "description": "CORSAIR TC100 RELAXED Siyah Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 14,
+    "createdAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+    "id": 1103,
+    "slug": "razer-iskur-v2-siyah-ergonomik-oyuncu-koltugu",
+    "name": "Razer Iskur V2 Siyah Ergonomik Oyuncu Koltuğu",
+    "brandSlug": "razer",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 19999,
+    "oldPrice": 24399,
+    "cartPrice": null,
+    "stock": 17,
+    "rating": 3.9,
+    "reviewCount": 113,
+    "soldCount": 1083,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg",
+      "/images/products/oyuncu-koltuklari-1.svg"
+    ],
+    "specs": {
+      "Marka": "Razer",
+      "Renk": "Siyah",
+      "Malzeme": "Deri",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "Razer Iskur V2 Siyah Ergonomik Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-11-18T00:00:00.000Z"
+  },
+  {
+    "id": 1104,
+    "slug": "asus-rog-destrier-ergo-oyuncu-koltugu",
+    "name": "ASUS ROG Destrier Ergo Oyuncu Koltuğu",
+    "brandSlug": "asus",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 24999,
+    "oldPrice": 30499,
+    "cartPrice": 23749,
+    "stock": 0,
+    "rating": 4.9,
+    "reviewCount": 390,
+    "soldCount": 2271,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg"
+    ],
+    "specs": {
+      "Marka": "ASUS",
+      "Renk": "Siyah",
+      "Malzeme": "File",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "ASUS ROG Destrier Ergo Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 7,
+    "createdAt": "2026-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 1105,
+    "slug": "msi-mag-ch130-x-oyuncu-koltugu",
+    "name": "MSI MAG CH130 X Oyuncu Koltuğu",
+    "brandSlug": "msi",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 6499,
+    "oldPrice": null,
+    "cartPrice": 6174,
+    "stock": 42,
+    "rating": 3.7,
+    "reviewCount": 164,
+    "soldCount": 2987,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg",
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg"
+    ],
+    "specs": {
+      "Marka": "MSI",
+      "Renk": "Siyah",
+      "Malzeme": "Deri",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [],
+    "description": "MSI MAG CH130 X Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": 1106,
+    "slug": "gamepower-fortress-beyaz-oyuncu-koltugu",
+    "name": "GamePower Fortress Beyaz Oyuncu Koltuğu",
+    "brandSlug": "gamepower",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 4999,
+    "oldPrice": null,
+    "cartPrice": null,
+    "stock": 11,
+    "rating": 4.8,
+    "reviewCount": 14,
+    "soldCount": 2715,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg"
+    ],
+    "specs": {
+      "Marka": "GamePower",
+      "Renk": "Beyaz",
+      "Malzeme": "Deri",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "Vesta Siyah Kumaş Oyuncu",
+        "productId": 1101,
+        "priceDiff": 500
+      }
+    ],
+    "description": "GamePower Fortress Beyaz Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": null,
+    "createdAt": "2026-02-24T00:00:00.000Z"
+  },
+  {
+    "id": 1107,
+    "slug": "corsair-tc500-luxe-gri-oyuncu-koltugu",
+    "name": "CORSAIR TC500 LUXE Gri Oyuncu Koltuğu",
+    "brandSlug": "corsair",
+    "categorySlug": "oyuncu-koltuklari",
+    "price": 14999,
+    "oldPrice": 16349,
+    "cartPrice": null,
+    "stock": 0,
+    "rating": 4.7,
+    "reviewCount": 223,
+    "soldCount": 1278,
+    "images": [
+      "/images/products/oyuncu-koltuklari-1.svg",
+      "/images/products/oyuncu-koltuklari-2.svg",
+      "/images/products/oyuncu-koltuklari-3.svg"
+    ],
+    "specs": {
+      "Marka": "CORSAIR",
+      "Renk": "Gri",
+      "Malzeme": "Kumaş",
+      "Garanti": "2 Yıl"
+    },
+    "badges": [
+      "kargo-bedava"
+    ],
+    "variants": [
+      {
+        "group": "Model",
+        "label": "TC100 RELAXED Siyah Oyuncu",
+        "productId": 1102,
+        "priceDiff": -7000
+      }
+    ],
+    "description": "CORSAIR TC500 LUXE Gri Oyuncu Koltuğu, itopya klon mağazasında peşin fiyatına taksit imkânıyla. Ürün açıklaması örnek amaçlıdır.",
+    "lowestPriceDays": 30,
+    "createdAt": "2026-02-13T00:00:00.000Z"
+  }
+]

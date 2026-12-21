@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "bilgisayar-parcalari",
+    "name": "Bilgisayar Parçaları",
+    "categories": [
+      {
+        "slug": "islemci",
+        "name": "İşlemci",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "Soket",
+          "Çekirdek Sayısı",
+          "İşlemci Serisi"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/islemci.svg"
+      },
+      {
+        "slug": "anakart",
+        "name": "Anakart",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "Soket",
+          "Bellek Tipi",
+          "Form Faktörü"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/anakart.svg"
+      },
+      {
+        "slug": "ekran-karti",
+        "name": "Ekran Kartı",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "GPU Üreticisi",
+          "GPU Bellek Kapasitesi",
+          "Bellek Tipi"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/ekran-karti.svg"
+      },
+      {
+        "slug": "ram",
+        "name": "RAM (Bellek)",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "Bellek Tipi",
+          "Kapasite",
+          "Hız"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/ram.svg"
+      },
+      {
+        "slug": "bilgisayar-kasalari",
+        "name": "Bilgisayar Kasaları",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "Form Faktörü",
+          "Renk"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/bilgisayar-kasalari.svg"
+      },
+      {
+        "slug": "islemci-sogutucular",
+        "name": "İşlemci Soğutucular",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "Soğutma Tipi",
+          "Radyatör Boyutu"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/islemci-sogutucular.svg"
+      },
+      {
+        "slug": "powersupply",
+        "name": "Powersupply",
+        "groupSlug": "bilgisayar-parcalari",
+        "filterKeys": [
+          "Güç",
+          "Sertifika"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/powersupply.svg"
+      }
+    ]
+  },
+  {
+    "slug": "bilgisayar",
+    "name": "Bilgisayar",
+    "categories": [
+      {
+        "slug": "notebook",
+        "name": "Notebook",
+        "groupSlug": "bilgisayar",
+        "filterKeys": [
+          "İşlemci",
+          "Ekran Kartı",
+          "Ekran Boyutu"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/notebook.svg"
+      },
+      {
+        "slug": "gaming-pc",
+        "name": "Gaming Bilgisayar",
+        "groupSlug": "bilgisayar",
+        "filterKeys": [
+          "İşlemci",
+          "Ekran Kartı",
+          "RAM"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/gaming-pc.svg"
+      }
+    ]
+  },
+  {
+    "slug": "cevre-birimleri",
+    "name": "Çevre Birimleri",
+    "categories": [
+      {
+        "slug": "monitor",
+        "name": "Monitör",
+        "groupSlug": "cevre-birimleri",
+        "filterKeys": [
+          "Ekran Boyutu",
+          "Yenileme Hızı",
+          "Panel Tipi"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/monitor.svg"
+      },
+      {
+        "slug": "klavye",
+        "name": "Klavye",
+        "groupSlug": "cevre-birimleri",
+        "filterKeys": [
+          "Switch Tipi",
+          "Bağlantı"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/klavye.svg"
+      },
+      {
+        "slug": "mouse",
+        "name": "Mouse",
+        "groupSlug": "cevre-birimleri",
+        "filterKeys": [
+          "Bağlantı",
+          "DPI"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/mouse.svg"
+      },
+      {
+        "slug": "kulaklik",
+        "name": "Kulaklık",
+        "groupSlug": "cevre-birimleri",
+        "filterKeys": [
+          "Bağlantı",
+          "Ses Teknolojisi"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/kulaklik.svg"
+      },
+      {
+        "slug": "oyuncu-koltuklari",
+        "name": "Oyuncu Koltukları",
+        "groupSlug": "cevre-birimleri",
+        "filterKeys": [
+          "Renk",
+          "Malzeme"
+        ],
+        "isBuilderSlot": false,
+        "image": "/images/categories/oyuncu-koltuklari.svg"
+      }
+    ]
+  },
+  {
+    "slug": "depolama",
+    "name": "Depolama",
+    "categories": [
+      {
+        "slug": "ssd",
+        "name": "SSD",
+        "groupSlug": "depolama",
+        "filterKeys": [
+          "Kapasite",
+          "Arayüz"
+        ],
+        "isBuilderSlot": true,
+        "image": "/images/categories/ssd.svg"
+      }
+    ]
+  }
+]

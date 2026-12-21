@@ -1,0 +1,275 @@
+[
+  {
+    "slug": "dragon-5060-v21-core-ultra-5-225f-rtx-5060-16gb-500gb-gaming-pc",
+    "code": "DRAGON-5060",
+    "name": "DRAGON-5060 V21 Core Ultra 5 225F RTX 5060 16GB 500GB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 39999,
+    "oldPrice": null,
+    "tier": "standart",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1001
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1009
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1016
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1024
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1052
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1045
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1031
+      }
+    ]
+  },
+  {
+    "slug": "thunder-5060t-v16-ryzen-5-7500f-rtx-5060-ti-32gb-1tb-gaming-pc",
+    "code": "THUNDER-5060T",
+    "name": "THUNDER-5060T V16 Ryzen 5 7500F RTX 5060 Ti 32GB 1TB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 49999,
+    "oldPrice": null,
+    "tier": "standart",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1002
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1010
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1017
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1025
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1053
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1046
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1032
+      }
+    ]
+  },
+  {
+    "slug": "phoenix-3050-v10-core-i5-14400f-rtx-3050-16gb-500gb-gaming-pc",
+    "code": "PHOENIX-3050",
+    "name": "PHOENIX-3050 V10 Core i5-14400F RTX 3050 16GB 500GB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 27999,
+    "oldPrice": 33599,
+    "tier": "standart",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1003
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1011
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1018
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1026
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1054
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1047
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1033
+      }
+    ]
+  },
+  {
+    "slug": "kaiser-27-ryzen-7-7800x3d-rtx-5070-ti-32gb-2tb-gaming-pc",
+    "code": "KAISER-27",
+    "name": "KAISER-27 Ryzen 7 7800X3D RTX 5070 Ti 32GB 2TB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 84999,
+    "oldPrice": null,
+    "tier": "premium",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1004
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1012
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1019
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1027
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1055
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1048
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1034
+      }
+    ]
+  },
+  {
+    "slug": "thunder-5090-ryzen-9-9950x-rtx-5090-64gb-4tb-gaming-pc",
+    "code": "THUNDER-5090",
+    "name": "THUNDER-5090 Ryzen 9 9950X RTX 5090 64GB 4TB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 219999,
+    "oldPrice": 252999,
+    "tier": "premium",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1005
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1013
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1020
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1028
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1056
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1049
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1035
+      }
+    ]
+  },
+  {
+    "slug": "radeon-omega-ryzen-7-9700x-rx-9070-xt-32gb-2tb-gaming-pc",
+    "code": "RADEON-OMEGA",
+    "name": "RADEON-OMEGA Ryzen 7 9700X RX 9070 XT 32GB 2TB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 74999,
+    "oldPrice": null,
+    "tier": "premium",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1006
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1014
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1021
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1029
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1057
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1050
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1036
+      }
+    ]
+  },
+  {
+    "slug": "asgard-core-ultra-7-265k-rtx-5080-32gb-2tb-gaming-pc",
+    "code": "ASGARD",
+    "name": "ASGARD Core Ultra 7 265K RTX 5080 32GB 2TB Gaming PC",
+    "image": "/images/products/gaming-pc-1.svg",
+    "price": 119999,
+    "oldPrice": 137999,
+    "tier": "premium",
+    "components": [
+      {
+        "categorySlug": "islemci",
+        "productId": 1007
+      },
+      {
+        "categorySlug": "anakart",
+        "productId": 1015
+      },
+      {
+        "categorySlug": "ekran-karti",
+        "productId": 1022
+      },
+      {
+        "categorySlug": "ram",
+        "productId": 1030
+      },
+      {
+        "categorySlug": "ssd",
+        "productId": 1058
+      },
+      {
+        "categorySlug": "powersupply",
+        "productId": 1051
+      },
+      {
+        "categorySlug": "bilgisayar-kasalari",
+        "productId": 1037
+      }
+    ]
+  }
+]

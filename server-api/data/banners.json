@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "title": "Yılın Son Süper Fırsatları",
+    "image": "/images/banners/yilin-son-super-firsatlari.svg",
+    "link": "/kampanya/yilin-son-super-firsatlari",
+    "position": "hero"
+  },
+  {
+    "id": 2,
+    "title": "Peşin Fiyatına 6 Taksit",
+    "image": "/images/banners/pesin-fiyatina-taksit.svg",
+    "link": "/kampanya/pesin-fiyatina-taksit",
+    "position": "hero"
+  },
+  {
+    "id": 3,
+    "title": "Ödüllü Kampanyalar",
+    "image": "/images/banners/odullu-kampanyalar.svg",
+    "link": "/kampanya/odullu-kampanyalar",
+    "position": "hero"
+  },
+  {
+    "id": 10,
+    "title": "İşlemci",
+    "image": "/images/categories/islemci.svg",
+    "link": "/kategori/islemci",
+    "position": "small"
+  },
+  {
+    "id": 11,
+    "title": "Anakart",
+    "image": "/images/categories/anakart.svg",
+    "link": "/kategori/anakart",
+    "position": "small"
+  },
+  {
+    "id": 12,
+    "title": "Ekran Kartı",
+    "image": "/images/categories/ekran-karti.svg",
+    "link": "/kategori/ekran-karti",
+    "position": "small"
+  },
+  {
+    "id": 13,
+    "title": "RAM (Bellek)",
+    "image": "/images/categories/ram.svg",
+    "link": "/kategori/ram",
+    "position": "small"
+  },
+  {
+    "id": 14,
+    "title": "Bilgisayar Kasaları",
+    "image": "/images/categories/bilgisayar-kasalari.svg",
+    "link": "/kategori/bilgisayar-kasalari",
+    "position": "small"
+  },
+  {
+    "id": 15,
+    "title": "İşlemci Soğutucular",
+    "image": "/images/categories/islemci-sogutucular.svg",
+    "link": "/kategori/islemci-sogutucular",
+    "position": "small"
+  },
+  {
+    "id": 16,
+    "title": "Powersupply",
+    "image": "/images/categories/powersupply.svg",
+    "link": "/kategori/powersupply",
+    "position": "small"
+  },
+  {
+    "id": 17,
+    "title": "SSD",
+    "image": "/images/categories/ssd.svg",
+    "link": "/kategori/ssd",
+    "position": "small"
+  },
+  {
+    "id": 30,
+    "title": "OEM Paketler",
+    "image": "/images/banners/oem-paketler.svg",
+    "link": "/oem-paketler",
+    "position": "spotlight"
+  },
+  {
+    "id": 31,
+    "title": "Kendin Topla",
+    "image": "/images/banners/kendin-topla.svg",
+    "link": "/kendin-topla",
+    "position": "spotlight"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "amd",
+    "name": "AMD",
+    "logo": "/images/brands/amd.svg",
+    "description": "AMD ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "intel",
+    "name": "Intel",
+    "logo": "/images/brands/intel.svg",
+    "description": "Intel ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "msi",
+    "name": "MSI",
+    "logo": "/images/brands/msi.svg",
+    "description": "MSI ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "asus",
+    "name": "ASUS",
+    "logo": "/images/brands/asus.svg",
+    "description": "ASUS ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "gigabyte",
+    "name": "GIGABYTE",
+    "logo": "/images/brands/gigabyte.svg",
+    "description": "GIGABYTE ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "sapphire",
+    "name": "SAPPHIRE",
+    "logo": "/images/brands/sapphire.svg",
+    "description": "SAPPHIRE ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "corsair",
+    "name": "CORSAIR",
+    "logo": "/images/brands/corsair.svg",
+    "description": "CORSAIR ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "logo": "/images/brands/kingston.svg",
+    "description": "Kingston ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "samsung",
+    "name": "Samsung",
+    "logo": "/images/brands/samsung.svg",
+    "description": "Samsung ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  },
+  {
+    "slug": "logitech",
+    "name": "Logitech",
+    "logo": "/images/brands/logitech.svg",
+    "description": "Logitech ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  },
+  {
+    "slug": "razer",
+    "name": "Razer",
+    "logo": "/images/brands/razer.svg",
+    "description": "Razer ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  },
+  {
+    "slug": "steelseries",
+    "name": "SteelSeries",
+    "logo": "/images/brands/steelseries.svg",
+    "description": "SteelSeries ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": true
+  },
+  {
+    "slug": "lenovo",
+    "name": "Lenovo",
+    "logo": "/images/brands/lenovo.svg",
+    "description": "Lenovo ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  },
+  {
+    "slug": "nzxt",
+    "name": "NZXT",
+    "logo": "/images/brands/nzxt.svg",
+    "description": "NZXT ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  },
+  {
+    "slug": "aoc",
+    "name": "AOC",
+    "logo": "/images/brands/aoc.svg",
+    "description": "AOC ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  },
+  {
+    "slug": "gamepower",
+    "name": "GamePower",
+    "logo": "/images/brands/gamepower.svg",
+    "description": "GamePower ürünlerinde kampanyalı fiyatlar ve peşin fiyatına taksit imkânı.",
+    "featured": false
+  }
+]
