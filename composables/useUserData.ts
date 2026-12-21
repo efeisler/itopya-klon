@@ -96,10 +96,16 @@ export function useOrders() {
 
   async function getById(id: string): Promise<Order | null> {
     const { db, uid } = useDb()
-    const snap = await getDoc(doc(db, 'orders', id))
-    if (!snap.exists()) return null
-    const order = { ...(snap.data() as Omit<Order, 'id'>), id: snap.id }
-    return order.userId === uid ? order : null
+    try {
+      const snap = await getDoc(doc(db, 'orders', id))
+      if (!snap.exists()) return null
+      const order = { ...(snap.data() as Omit<Order, 'id'>), id: snap.id }
+      return order.userId === uid ? order : null
+    } catch (e) {
+      // Başkasına ait sipariş: güvenlik kuralı "permission-denied" döner → bulunamadı say
+      console.warn('[orders] okunamadı', e)
+      return null
+    }
   }
 
   async function cancel(id: string): Promise<void> {
