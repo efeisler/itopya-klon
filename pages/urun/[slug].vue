@@ -17,16 +17,20 @@ if (error.value || !product.value) {
 const p = computed(() => product.value as Product)
 
 const { data: similar, status: similarStatus } = useSimilarProducts(slug)
+// Benzer ürünler yalnızca istemcide çekilir: sunucuda "idle", istemcide "pending" olur. İkisinde de
+// iskelet gösterilsin ki SSR HTML'i ile ilk istemci render'ı aynı kalsın (hidrasyon uyuşmazlığı olmasın).
+const similarLoading = computed(() => similarStatus.value === 'idle' || similarStatus.value === 'pending')
 
 // Hazır sistemlerde paket bileşenlerini göster
 interface OemDetail {
   package: OemPackage
   components: { categorySlug: string; categoryName: string; product: Product | null }[]
 }
-const { data: oem } = await useAsyncData(
-  `oem-${slug.value}`,
-  () => (p.value.categorySlug === 'gaming-pc' ? api.get<OemDetail>(`/oem-packages/${slug.value}`).catch(() => null) : Promise.resolve(null))
-)
+// useAsyncData null/undefined dönmemeli (yoksa istemcide tekrar istek atar); bu yüzden nesneye sarılır
+const { data: oemData } = await useAsyncData(`oem-${slug.value}`, async () => ({
+  detail: p.value.categorySlug === 'gaming-pc' ? await api.get<OemDetail>(`/oem-packages/${slug.value}`).catch(() => null) : null
+}))
+const oem = computed(() => oemData.value?.detail ?? null)
 
 const category = computed(() => catalog.categoryBySlug(p.value.categorySlug))
 const group = computed(() => catalog.groups.find((g) => g.slug === category.value?.groupSlug))
@@ -215,7 +219,7 @@ useHead({
       </template>
     </MoleculesTabs>
 
-    <OrganismsProductCarousel title="Benzer Ürünler" :products="similar ?? []" :loading="similarStatus === 'pending'" />
+    <OrganismsProductCarousel title="Benzer Ürünler" :products="similar ?? []" :loading="similarLoading" />
   </div>
 </template>
 
