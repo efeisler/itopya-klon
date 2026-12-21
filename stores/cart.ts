@@ -1,6 +1,5 @@
 // Cart store: misafir kullanıcıda localStorage, giriş yapmış kullanıcıda Firestore "carts/{uid}" belgesi.
 import { defineStore } from 'pinia'
-import { doc, getDoc, setDoc } from 'firebase/firestore'
 import type { CartItem, ProductSummary } from '~/types'
 
 const STORAGE_KEY = 'itopya-cart'
@@ -8,6 +7,7 @@ export const FREE_SHIPPING_LIMIT = 2000
 export const SHIPPING_FEE = 89.9
 
 export const useCartStore = defineStore('cart', () => {
+  const firebase = useFirebase()
   const items = ref<CartItem[]>([])
   const hydrated = ref(false)
 
@@ -18,23 +18,28 @@ export const useCartStore = defineStore('cart', () => {
   const total = computed(() => subtotal.value + shippingCost.value)
   const isEmpty = computed(() => items.value.length === 0)
 
-  function remoteDoc() {
-    const fb = useNuxtApp().$firebase
+  /** Girişliyse Firestore'daki carts/{uid} belge referansı, değilse null */
+  async function remoteDoc() {
     const uid = useAuthStore().uid
-    return fb && uid ? doc(fb.db, 'carts', uid) : null
+    if (!uid) return null
+    const fb = await firebase.load()
+    if (!fb) return null
+    const { doc } = await loadFirestore()
+    return doc(fb.db, 'carts', uid)
   }
 
   /** Her değişiklikte hem localStorage'a hem (girişliyse) Firestore'a yaz */
   async function persist(): Promise<void> {
     if (!import.meta.client) return
     localStorage.setItem(STORAGE_KEY, JSON.stringify(items.value))
-    const ref = remoteDoc()
-    if (ref) {
-      try {
+    try {
+      const ref = await remoteDoc()
+      if (ref) {
+        const { setDoc } = await loadFirestore()
         await setDoc(ref, { items: items.value, updatedAt: new Date().toISOString() })
-      } catch (e) {
-        console.error('[cart] Firestore yazılamadı', e)
       }
+    } catch (e) {
+      console.error('[cart] Firestore yazılamadı', e)
     }
   }
 
@@ -52,10 +57,11 @@ export const useCartStore = defineStore('cart', () => {
 
   /** Giriş yapılınca Firestore'daki sepetle yereldeki sepeti birleştir */
   async function syncWithRemote(): Promise<void> {
-    const ref = remoteDoc()
+    const ref = await remoteDoc()
     if (!ref) return
     // Giriş, sayfa mount olmadan tamamlanırsa önce yerel sepeti yükle ki birleştirmede kaybolmasın
     if (!hydrated.value) hydrateFromStorage()
+    const { getDoc } = await loadFirestore()
     const snap = await getDoc(ref)
     const remote = snap.exists() ? ((snap.data() as { items: CartItem[] }).items ?? []) : []
     const merged = [...remote]

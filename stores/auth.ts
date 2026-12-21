@@ -1,15 +1,7 @@
 // Auth store: Firebase Authentication oturumu + Firestore "users" koleksiyonundaki profil.
+// Firebase SDK dinamik yüklenir (bkz. composables/useFirebase.ts).
 import { defineStore } from 'pinia'
-import {
-  createUserWithEmailAndPassword,
-  onAuthStateChanged,
-  sendPasswordResetEmail,
-  signInWithEmailAndPassword,
-  signOut,
-  updateProfile,
-  type User
-} from 'firebase/auth'
-import { doc, getDoc, setDoc } from 'firebase/firestore'
+import type { User } from 'firebase/auth'
 import type { UserProfile } from '~/types'
 
 /** Firebase hata kodlarını Türkçe mesaja çevirir */
@@ -29,6 +21,7 @@ export function authErrorMessage(err: unknown): string {
 }
 
 export const useAuthStore = defineStore('auth', () => {
+  const firebase = useFirebase()
   const profile = ref<UserProfile | null>(null)
   /** onAuthStateChanged ilk kez tetiklendi mi (middleware bunu bekler) */
   const ready = ref(false)
@@ -38,14 +31,15 @@ export const useAuthStore = defineStore('auth', () => {
   const uid = computed(() => profile.value?.uid ?? null)
   const displayName = computed(() => (profile.value ? `${profile.value.firstName} ${profile.value.lastName}`.trim() : ''))
 
-  function services() {
-    const fb = useNuxtApp().$firebase
+  async function services() {
+    const fb = await firebase.load()
     if (!fb) throw Object.assign(new Error('not configured'), { code: 'firebase/not-configured' })
     return fb
   }
 
   async function loadProfile(user: User): Promise<void> {
-    const { db } = services()
+    const { db } = await services()
+    const { doc, getDoc, setDoc } = await loadFirestore()
     const snap = await getDoc(doc(db, 'users', user.uid))
     if (snap.exists()) {
       profile.value = snap.data() as UserProfile
@@ -65,13 +59,14 @@ export const useAuthStore = defineStore('auth', () => {
     }
   }
 
-  /** plugins/auth.client.ts tarafından bir kez çağrılır */
-  function init(): void {
-    const fb = useNuxtApp().$firebase
+  /** plugins/session.client.ts tarafından bir kez çağrılır */
+  async function init(): Promise<void> {
+    const fb = await firebase.load()
     if (!fb) {
       markReady()
       return
     }
+    const { onAuthStateChanged } = await loadFirebaseAuth()
     onAuthStateChanged(fb.auth, async (user) => {
       try {
         if (user) await loadProfile(user)
@@ -97,13 +92,15 @@ export const useAuthStore = defineStore('auth', () => {
   }
 
   async function login(email: string, password: string): Promise<void> {
-    const { auth } = services()
+    const { auth } = await services()
+    const { signInWithEmailAndPassword } = await loadFirebaseAuth()
     const cred = await signInWithEmailAndPassword(auth, email, password)
     await loadProfile(cred.user)
   }
 
   async function register(input: { email: string; password: string; firstName: string; lastName: string; phone: string }): Promise<void> {
-    const { auth, db } = services()
+    const { auth, db } = await services()
+    const [{ createUserWithEmailAndPassword, updateProfile }, { doc, setDoc }] = await Promise.all([loadFirebaseAuth(), loadFirestore()])
     const cred = await createUserWithEmailAndPassword(auth, input.email, input.password)
     await updateProfile(cred.user, { displayName: `${input.firstName} ${input.lastName}` })
     const p: UserProfile = {
@@ -120,7 +117,8 @@ export const useAuthStore = defineStore('auth', () => {
 
   async function updateUserProfile(data: Pick<UserProfile, 'firstName' | 'lastName' | 'phone'>): Promise<void> {
     if (!profile.value) return
-    const { db, auth } = services()
+    const { db, auth } = await services()
+    const [{ updateProfile }, { doc, setDoc }] = await Promise.all([loadFirebaseAuth(), loadFirestore()])
     const next = { ...profile.value, ...data }
     await setDoc(doc(db, 'users', next.uid), next)
     if (auth.currentUser) await updateProfile(auth.currentUser, { displayName: `${data.firstName} ${data.lastName}` })
@@ -128,11 +126,15 @@ export const useAuthStore = defineStore('auth', () => {
   }
 
   async function resetPassword(email: string): Promise<void> {
-    await sendPasswordResetEmail(services().auth, email)
+    const { auth } = await services()
+    const { sendPasswordResetEmail } = await loadFirebaseAuth()
+    await sendPasswordResetEmail(auth, email)
   }
 
   async function logout(): Promise<void> {
-    await signOut(services().auth)
+    const { auth } = await services()
+    const { signOut } = await loadFirebaseAuth()
+    await signOut(auth)
     profile.value = null
   }
 

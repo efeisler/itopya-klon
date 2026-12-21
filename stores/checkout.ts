@@ -1,6 +1,5 @@
 // Checkout store: çok adımlı ödeme akışı (Adres → Kargo → Ödeme) ve siparişin Firestore'a yazılması.
 import { defineStore } from 'pinia'
-import { addDoc, collection } from 'firebase/firestore'
 import type { Address, Order, PaymentInfo, ShippingMethod, ShippingOption } from '~/types'
 
 export const SHIPPING_OPTIONS: ShippingOption[] = [
@@ -12,6 +11,7 @@ export const SHIPPING_OPTIONS: ShippingOption[] = [
 export const CHECKOUT_STEPS = ['Adres', 'Kargo', 'Ödeme'] as const
 
 export const useCheckoutStore = defineStore('checkout', () => {
+  const firebase = useFirebase()
   const step = ref(0)
   const address = ref<Address | null>(null)
   const shippingMethod = ref<ShippingMethod>('standart')
@@ -36,10 +36,11 @@ export const useCheckoutStore = defineStore('checkout', () => {
 
   /** Simüle ödeme: gerçek tahsilat yok, kart bilgisinin yalnızca son 4 hanesi saklanır */
   async function placeOrder(payment: PaymentInfo): Promise<string> {
-    const fb = useNuxtApp().$firebase
     const auth = useAuthStore()
     const cart = useCartStore()
+    const fb = await firebase.load()
     if (!fb || !auth.uid || !address.value) throw new Error('Sipariş için giriş ve adres gerekli')
+    const { addDoc, collection } = await loadFirestore()
 
     placing.value = true
     try {

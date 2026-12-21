@@ -7,6 +7,7 @@ const auth = useAuthStore()
 const { requireLogin } = useAuth()
 const toast = useToast()
 const { add } = useMyReviews()
+const fetchProductReviews = useProductReviews()
 
 const reviews = ref<Review[]>([])
 const loading = ref(true)

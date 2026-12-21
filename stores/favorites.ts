@@ -1,9 +1,9 @@
 // Favorites store ("Listelerim"): Firestore "favorites/{uid}" belgesinde ürün id listesi. Giriş gerektirir.
 import { defineStore } from 'pinia'
-import { doc, getDoc, setDoc } from 'firebase/firestore'
 import type { FavoriteItem } from '~/types'
 
 export const useFavoritesStore = defineStore('favorites', () => {
+  const firebase = useFirebase()
   const items = ref<FavoriteItem[]>([])
   const loading = ref(false)
 
@@ -14,17 +14,21 @@ export const useFavoritesStore = defineStore('favorites', () => {
     return ids.value.has(productId)
   }
 
-  function remoteDoc() {
-    const fb = useNuxtApp().$firebase
+  async function remoteDoc() {
     const uid = useAuthStore().uid
-    return fb && uid ? doc(fb.db, 'favorites', uid) : null
+    if (!uid) return null
+    const fb = await firebase.load()
+    if (!fb) return null
+    const { doc } = await loadFirestore()
+    return doc(fb.db, 'favorites', uid)
   }
 
   async function load(): Promise<void> {
-    const ref = remoteDoc()
-    if (!ref) return
     loading.value = true
     try {
+      const ref = await remoteDoc()
+      if (!ref) return
+      const { getDoc } = await loadFirestore()
       const snap = await getDoc(ref)
       items.value = snap.exists() ? ((snap.data() as { items: FavoriteItem[] }).items ?? []) : []
     } finally {
@@ -34,7 +38,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
 
   /** Listeye ekle/çıkar. Dönüş: ürün artık listede mi */
   async function toggle(productId: number): Promise<boolean> {
-    const ref = remoteDoc()
+    const ref = await remoteDoc()
     if (!ref) throw new Error('Giriş gerekli')
     const previous = items.value
     // İyimser güncelleme: önce arayüzü değiştir, hata olursa geri al
@@ -42,6 +46,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
       ? items.value.filter((i) => i.productId !== productId)
       : [...items.value, { productId, addedAt: new Date().toISOString() }]
     try {
+      const { setDoc } = await loadFirestore()
       await setDoc(ref, { items: items.value })
     } catch (e) {
       items.value = previous

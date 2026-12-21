@@ -9,7 +9,7 @@ export default defineNuxtPlugin({
     const favorites = useFavoritesStore()
     const builder = useBuilderStore()
 
-    auth.init()
+    void auth.init() // Firebase SDK'sını arka planda yükler; middleware'ler waitUntilReady ile bekler
 
     nuxtApp.hook('app:mounted', () => {
       cart.hydrateFromStorage()
