@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#eef2ff"/><rect x="90" y="106" width="200" height="180" rx="18" fill="#4a2140" opacity="0.9"/><text x="200" y="350" font-family="Arial" font-size="22" fill="#374151" text-anchor="middle">Oyuncu Koltukları</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#283246"/><stop offset="1" stop-color="#1c2230"/></linearGradient>
+<linearGradient id="rgb" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".5" stop-color="#9ca3af"/><stop offset="1" stop-color="#e5e7eb"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#2563eb" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#60a5fa" stop-opacity=".9"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+</defs><rect width="400" height="400" fill="#ffffff"/><ellipse cx="200" cy="370" rx="110" ry="8.8" fill="#000" opacity=".12"/>
+<path d="M145 40 h110 a20 20 0 0 1 20 20 v170 h-150 v-170 a20 20 0 0 1 20 -20z" fill="url(#bd)" stroke="#0b0e15" stroke-width="3"/>
+<path d="M165 60 v160 M235 60 v160" stroke="#2563eb" stroke-width="10"/>
+<rect x="175" y="70" width="50" height="24" rx="10" fill="#0b0e15"/>
+<rect x="115" y="225" width="170" height="40" rx="14" fill="url(#bd)" stroke="#0b0e15" stroke-width="3"/>
+<rect x="100" y="185" width="22" height="70" rx="6" fill="#0b0e15"/><rect x="278" y="185" width="22" height="70" rx="6" fill="#0b0e15"/>
+<rect x="193" y="265" width="14" height="60" fill="url(#metal)"/>
+<path d="M120 345 L200 325 L280 345 M200 325 L200 355" stroke="#0b0e15" stroke-width="8" stroke-linecap="round"/>
+<circle cx="120" cy="348" r="8" fill="#0b0e15"/><circle cx="200" cy="358" r="8" fill="#0b0e15"/><circle cx="280" cy="348" r="8" fill="#0b0e15"/></svg>

@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><rect width="300" height="200" rx="12" fill="#3b2f63"/><text x="150" y="110" font-family="Arial" font-weight="700" font-size="22" fill="#fff" text-anchor="middle">SSD</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><defs>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c323b"/><stop offset="1" stop-color="#1f2329"/></linearGradient>
+<linearGradient id="rgb" x1="0" x2="1"><stop offset="0" stop-color="#e11d48"/><stop offset=".5" stop-color="#fb7185"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".5" stop-color="#9ca3af"/><stop offset="1" stop-color="#e5e7eb"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#e11d48" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fb7185" stop-opacity=".9"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+</defs>
+<defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b2f63"/><stop offset="1" stop-color="#0b0e15"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#tile)"/><circle cx="430" cy="200" r="190" fill="#ffffff" opacity=".07"/>
+<g transform="translate(250 40) scale(.8)"><ellipse cx="200" cy="270" rx="170" ry="13.6" fill="#000" opacity=".12"/>
+<rect x="30" y="160" width="340" height="90" rx="8" fill="#14532d"/>
+<rect x="60" y="150" width="270" height="105" rx="8" fill="url(#bd)" stroke="#c4c8d0" stroke-width="2"/>
+<rect x="60" y="150" width="270" height="8" rx="4" fill="url(#rgb)"/>
+<text x="195" y="215" font-family="Arial" font-weight="800" font-size="26" fill="#374151" text-anchor="middle">NVMe M.2</text>
+<rect x="336" y="168" width="26" height="5" fill="#c8a24a"/><rect x="336" y="177" width="26" height="5" fill="#c8a24a"/><rect x="336" y="186" width="26" height="5" fill="#c8a24a"/><rect x="336" y="195" width="26" height="5" fill="#c8a24a"/><rect x="336" y="204" width="26" height="5" fill="#c8a24a"/><rect x="336" y="213" width="26" height="5" fill="#c8a24a"/><rect x="336" y="222" width="26" height="5" fill="#c8a24a"/><rect x="336" y="231" width="26" height="5" fill="#c8a24a"/>
+<circle cx="45" cy="205" r="9" fill="#0b0e15" stroke="#c8a24a" stroke-width="3"/></g>
+<text x="40" y="330" font-family="Arial" font-weight="800" font-size="40" fill="#fff">SSD</text>
+<rect x="40" y="350" width="60" height="6" rx="3" fill="#ff6a00"/></svg>

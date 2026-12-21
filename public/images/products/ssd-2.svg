@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#eef2ff"/><rect x="90" y="106" width="200" height="180" rx="18" fill="#3b2f63" opacity="0.9"/><text x="200" y="350" font-family="Arial" font-size="22" fill="#374151" text-anchor="middle">SSD</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#283246"/><stop offset="1" stop-color="#1c2230"/></linearGradient>
+<linearGradient id="rgb" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".5" stop-color="#9ca3af"/><stop offset="1" stop-color="#e5e7eb"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#2563eb" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#60a5fa" stop-opacity=".9"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+</defs><rect width="400" height="400" fill="#ffffff"/><ellipse cx="200" cy="270" rx="170" ry="13.6" fill="#000" opacity=".12"/>
+<rect x="30" y="160" width="340" height="90" rx="8" fill="#14532d"/>
+<rect x="60" y="150" width="270" height="105" rx="8" fill="url(#bd)" stroke="#0b0e15" stroke-width="2"/>
+<rect x="60" y="150" width="270" height="8" rx="4" fill="url(#rgb)"/>
+<text x="195" y="215" font-family="Arial" font-weight="800" font-size="26" fill="#e5e7eb" text-anchor="middle">NVMe M.2</text>
+<rect x="336" y="168" width="26" height="5" fill="#c8a24a"/><rect x="336" y="177" width="26" height="5" fill="#c8a24a"/><rect x="336" y="186" width="26" height="5" fill="#c8a24a"/><rect x="336" y="195" width="26" height="5" fill="#c8a24a"/><rect x="336" y="204" width="26" height="5" fill="#c8a24a"/><rect x="336" y="213" width="26" height="5" fill="#c8a24a"/><rect x="336" y="222" width="26" height="5" fill="#c8a24a"/><rect x="336" y="231" width="26" height="5" fill="#c8a24a"/>
+<circle cx="45" cy="205" r="9" fill="#0b0e15" stroke="#c8a24a" stroke-width="3"/></svg>

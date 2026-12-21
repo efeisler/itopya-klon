@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#eef2ff"/><rect x="90" y="106" width="200" height="180" rx="18" fill="#3b2f63" opacity="0.9"/><text x="200" y="350" font-family="Arial" font-size="22" fill="#374151" text-anchor="middle">Mouse</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#283246"/><stop offset="1" stop-color="#1c2230"/></linearGradient>
+<linearGradient id="rgb" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".5" stop-color="#9ca3af"/><stop offset="1" stop-color="#e5e7eb"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#2563eb" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#60a5fa" stop-opacity=".9"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+</defs><rect width="400" height="400" fill="#ffffff"/><ellipse cx="200" cy="330" rx="80" ry="6.4" fill="#000" opacity=".12"/>
+<path d="M200 70 C 280 70, 300 150, 295 230 C 290 300, 250 330, 200 330 C 150 330, 110 300, 105 230 C 100 150, 120 70, 200 70Z" fill="url(#bd)" stroke="#0b0e15" stroke-width="3"/>
+<path d="M200 70 v100" stroke="#0b0e15" stroke-width="3"/><rect x="192" y="100" width="16" height="36" rx="8" fill="#0b0e15" stroke="url(#rgb)" stroke-width="2"/>
+<path d="M135 270 C 160 300, 240 300, 265 270" fill="none" stroke="url(#rgb)" stroke-width="5"/></svg>

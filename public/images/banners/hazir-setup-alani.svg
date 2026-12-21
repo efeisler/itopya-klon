@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#123a52"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><rect width="1200" height="400" fill="url(#g)"/><text x="80" y="190" font-family="Arial" font-weight="800" font-size="64" fill="#fff">Hazır Setup Alanı</text><text x="80" y="260" font-family="Arial" font-size="32" fill="#fff" opacity="0.9">Setup ürünlerinde fırsat</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560"><defs>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c323b"/><stop offset="1" stop-color="#1f2329"/></linearGradient>
+<linearGradient id="rgb" x1="0" x2="1"><stop offset="0" stop-color="#e11d48"/><stop offset=".5" stop-color="#fb7185"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".5" stop-color="#9ca3af"/><stop offset="1" stop-color="#e5e7eb"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#e11d48" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fb7185" stop-opacity=".9"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+</defs>
+<defs><linearGradient id="bn" x1="0" x2="1"><stop offset="0" stop-color="#123a52"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs>
+<rect width="1200" height="560" fill="url(#bn)"/>
+<circle cx="900" cy="280" r="260" fill="#fff" opacity=".08"/><circle cx="900" cy="280" r="180" fill="#fff" opacity=".08"/>
+<g transform="translate(800 150) scale(.65)"><ellipse cx="200" cy="345" rx="120" ry="9.6" fill="#000" opacity=".12"/>
+<rect x="30" y="60" width="340" height="200" rx="10" fill="#c4c8d0"/>
+<rect x="38" y="68" width="324" height="180" rx="4" fill="url(#screen)"/>
+<path d="M60 230 C 140 150, 230 210, 340 110" fill="none" stroke="#22d3ee" stroke-width="3" opacity=".7"/>
+<rect x="185" y="260" width="30" height="60" fill="url(#bd)"/><path d="M120 340 q80 -30 160 0z" fill="url(#bd)"/>
+<rect x="30" y="256" width="340" height="4" fill="url(#rgb)"/></g>
+<text x="80" y="275" font-family="Arial" font-weight="800" font-size="58" fill="#fff">Hazır Setup Alanı</text>
+<text x="80" y="335" font-family="Arial" font-size="30" fill="#fff" opacity=".92">Setup ürünlerinde fırsat</text>
+<rect x="80" y="370" width="190" height="50" rx="25" fill="#fff"/><text x="175" y="403" font-family="Arial" font-weight="700" font-size="22" fill="#1b1f3b" text-anchor="middle">Hemen İncele</text></svg>

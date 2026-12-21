@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#f3f4f6"/><rect x="80" y="98" width="220" height="190" rx="18" fill="#1b1f3b" opacity="0.9"/><text x="200" y="350" font-family="Arial" font-size="22" fill="#374151" text-anchor="middle">Monitör</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c323b"/><stop offset="1" stop-color="#1f2329"/></linearGradient>
+<linearGradient id="rgb" x1="0" x2="1"><stop offset="0" stop-color="#e11d48"/><stop offset=".5" stop-color="#fb7185"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".5" stop-color="#9ca3af"/><stop offset="1" stop-color="#e5e7eb"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#e11d48" stop-opacity=".55"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fb7185" stop-opacity=".9"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+</defs><rect width="400" height="400" fill="#ffffff"/><ellipse cx="200" cy="345" rx="120" ry="9.6" fill="#000" opacity=".12"/>
+<rect x="30" y="60" width="340" height="200" rx="10" fill="#0d0f12"/>
+<rect x="38" y="68" width="324" height="180" rx="4" fill="url(#screen)"/>
+<path d="M60 230 C 140 150, 230 210, 340 110" fill="none" stroke="#fb7185" stroke-width="3" opacity=".7"/>
+<rect x="185" y="260" width="30" height="60" fill="url(#bd)"/><path d="M120 340 q80 -30 160 0z" fill="url(#bd)"/>
+<rect x="30" y="256" width="340" height="4" fill="url(#rgb)"/></svg>
