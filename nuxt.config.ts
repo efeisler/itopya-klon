@@ -69,5 +69,14 @@ export default defineNuxtConfig({
     '/kayit': csr,
     '/sifre-sifirlama': csr,
     '/hesabim/**': csr
+  },
+
+  // `nuxt generate` tüm siteyi linkleri takip ederek statik üretir (build'de yalnızca SSG rotaları).
+  // Sorgu parametreli varyantlar (?kategori=, ?sayfa=, ?siralama=) aynı sayfanın filtreleridir;
+  // ayrıca üretilmez — filtreleme istemcide yapılır.
+  nitro: {
+    prerender: {
+      ignore: [(route: string) => route.includes('?')]
+    }
   }
 })
