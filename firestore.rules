@@ -1,0 +1,70 @@
+rules_version = '2';
+
+// itopya klon — Firestore güvenlik kuralları
+// İlke: kullanıcı yalnızca kendi verisini okur/yazar. Yorumlar herkese açık okunur.
+// Konsola yükleme: Firebase Console > Firestore Database > Rules (veya: firebase deploy --only firestore:rules)
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    // Yeni belgede userId alanı oturum sahibine ait olmalı
+    function createsOwn() {
+      return signedIn() && request.resource.data.userId == request.auth.uid;
+    }
+    // Mevcut belge oturum sahibine ait olmalı
+    function ownsExisting() {
+      return signedIn() && resource.data.userId == request.auth.uid;
+    }
+
+    // users/{uid} — profil
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // carts/{uid} — sepet (tek belge, items dizisi)
+    match /carts/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // favorites/{uid} — Listelerim (tek belge, items dizisi)
+    match /favorites/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // addresses/{id} — userId alanı ile sahiplik
+    match /addresses/{id} {
+      allow read, update, delete: if ownsExisting();
+      allow create: if createsOwn();
+    }
+
+    // orders/{id} — sipariş oluşturma ve okuma; kullanıcı yalnızca "iptal" durumuna güncelleyebilir
+    match /orders/{id} {
+      allow read: if ownsExisting();
+      allow create: if createsOwn() && request.resource.data.status == 'hazirlaniyor';
+      allow update: if ownsExisting()
+        && resource.data.status == 'hazirlaniyor'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status == 'iptal';
+      allow delete: if false;
+    }
+
+    // reviews/{id} — herkes okuyabilir; yalnızca sahibi oluşturur/siler; puan 1-5 arası
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if createsOwn()
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5
+        && request.resource.data.comment is string
+        && request.resource.data.comment.size() >= 10
+        && request.resource.data.comment.size() <= 1000;
+      allow delete: if ownsExisting();
+      allow update: if false;
+    }
+  }
+}
