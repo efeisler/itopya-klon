@@ -93,6 +93,8 @@ export interface OemPackageComponent {
 }
 
 export interface OemPackage {
+  /** gaming-pc kategorisindeki karşılık gelen ürün (sepete eklenen) */
+  productId: number
   slug: string
   code: string
   name: string

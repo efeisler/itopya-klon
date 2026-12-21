@@ -291,6 +291,7 @@ const firstId = (slug: string, i = 0): number => byCat(slug)[i]?.id ?? 0
 
 // --- OEM paketler (hazır sistem önerileri) ---
 const oemPackages: OemPackage[] = byCat('gaming-pc').map((pc, i) => ({
+  productId: pc.id,
   slug: pc.slug,
   code: pc.name.split(' ')[0] ?? pc.slug,
   name: pc.name,
