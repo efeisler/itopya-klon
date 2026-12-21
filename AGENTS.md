@@ -21,7 +21,7 @@ Ajan her oturumda önce bu dosyayı okur.
 
 ## Atomic Design kuralları
 - `components/atoms/` — tek sorumlu en küçük parça. Başka bileşen, store, composable (useId vb. Vue/Nuxt yerleşikleri hariç) veya API kullanmaz.
-- `components/molecules/` — atomlardan oluşur. Yalnızca props/emit ile çalışır, **store'a erişmez**, API çağırmaz.
+- `components/molecules/` — atomlardan oluşur. Yalnızca props/emit ile çalışır, **store'a erişmez**, API çağırmaz. Aynı seviyedeki küçük bir molecule'ü içerebilir (ör. `ProductCard` → `ProductPrice`, `CartItem` → `QuantitySelector`); organism'i asla içe aktarmaz.
 - `components/organisms/` — bağımsız arayüz bölümü. Store ve composable kullanabilir.
 - `layouts/` — template katmanı. Veri çekmez; yalnızca yerleşim ve `<slot />` sağlar.
 - `pages/` — veri çeker (`useAsyncData` / `useFetch`), organism'leri birleştirir, `useSeoMeta` tanımlar.
