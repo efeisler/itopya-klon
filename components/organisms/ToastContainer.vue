@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: ekranın sağ üstünde bildirim yığını.
+// Organism: ekranın sol altında bildirim yığını.
 const ui = useUiStore()
 </script>
 
@@ -12,9 +12,10 @@ const ui = useUiStore()
 </template>
 
 <style scoped>
-.toasts { position: fixed; top: 16px; right: 16px; z-index: 300; display: flex; flex-direction: column; gap: 10px; }
+/* Sol altta: sağdan açılan mini sepet çekmecesiyle çakışmasın */
+.toasts { position: fixed; bottom: 16px; left: 16px; z-index: 300; display: flex; flex-direction: column-reverse; gap: 10px; }
 .toast-enter-active, .toast-leave-active { transition: all 0.25s ease; }
-.toast-enter-from, .toast-leave-to { opacity: 0; transform: translateX(40px); }
+.toast-enter-from, .toast-leave-to { opacity: 0; transform: translateX(-40px); }
 @media (max-width: 767px) {
   .toasts { left: 16px; right: 16px; }
 }
