@@ -99,3 +99,9 @@ textarea {
 .page-leave-to {
   opacity: 0;
 }
+
+/* Hesabım sayfalarında ortak başlık ve kart */
+.acc-page { display: flex; flex-direction: column; gap: 16px; }
+.acc-title { margin: 0; font-size: 20px; }
+.acc-sub { margin: 0 0 12px; font-size: 16px; }
+.acc-card { padding: 20px; }
