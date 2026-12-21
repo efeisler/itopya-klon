@@ -11,7 +11,7 @@ const activeCategory = computed(() => (typeof route.query.kategori === 'string' 
 const { data: detail, error } = await useAsyncData(`brand-${slug.value}`, () =>
   api.get<{ brand: Brand; categories: Category[] }>(`/brands/${slug.value}`)
 )
-if (error.value) throw createError({ statusCode: error.value.statusCode, statusMessage: error.value.statusMessage, fatal: true })
+if (error.value) throw createError({ statusCode: error.value.statusCode, message: error.value.message, fatal: true })
 
 // Marka filtresi sabit; kategori sekmesi seçilirse kategori de eklenir
 const brandFilters = computed(() => ({ ...filters.value, brands: [slug.value] }))

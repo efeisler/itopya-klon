@@ -48,7 +48,7 @@ useSeoMeta({
       tone="error"
       icon="alert"
       title="İçerik yüklenemedi"
-      :text="error.statusMessage"
+      :text="error.message"
       action-label="Tekrar Dene"
       @action="refresh()"
     />

@@ -30,9 +30,9 @@ export function useApi() {
     } catch (err: unknown) {
       const data = (err as { data?: unknown }).data
       if (isApiError(data)) {
-        throw createError({ statusCode: data.error.status, statusMessage: data.error.message, fatal: false })
+        throw createError({ statusCode: data.error.status, message: data.error.message, fatal: false })
       }
-      throw createError({ statusCode: 503, statusMessage: 'Katalog servisine ulaşılamadı. "npm run api" çalışıyor mu?' })
+      throw createError({ statusCode: 503, message: 'Katalog servisine ulaşılamadı. "npm run api" çalışıyor mu?' })
     }
   }
 

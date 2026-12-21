@@ -20,7 +20,7 @@ useSeoMeta({
     <MoleculesEmptyState v-if="!q" icon="search" title="Ne aramıştınız?" text="Üstteki arama kutusuna ürün, kategori veya marka adı yazın." />
     <template v-else>
       <h1 class="page-title">"{{ q }}" için arama sonuçları</h1>
-      <MoleculesEmptyState v-if="error" tone="error" icon="alert" title="Arama yapılamadı" :text="error.statusMessage" />
+      <MoleculesEmptyState v-if="error" tone="error" icon="alert" title="Arama yapılamadı" :text="error.message" />
       <OrganismsProductListing
         v-else
         :result="data"

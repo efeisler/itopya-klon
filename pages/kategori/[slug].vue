@@ -19,7 +19,7 @@ const { data: detail, error } = await useAsyncData(`category-${slug.value}`, () 
   watch: [slug]
 })
 if (error.value) {
-  throw createError({ statusCode: error.value.statusCode, statusMessage: error.value.statusMessage, fatal: true })
+  throw createError({ statusCode: error.value.statusCode, message: error.value.message, fatal: true })
 }
 
 const { data: products, status } = await useProductList(`category-products-${slug.value}`, { category: slug.value }, filters)
