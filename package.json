@@ -11,7 +11,8 @@
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck",
     "postinstall": "nuxt prepare",
-    "data:generate": "tsx server-api/scripts/generate-data.ts"
+    "data:generate": "tsx server-api/scripts/generate-data.ts",
+    "data:placeholders": "tsx server-api/scripts/generate-placeholders.ts"
   },
   "dependencies": {
     "@pinia/nuxt": "^0.11.3",
