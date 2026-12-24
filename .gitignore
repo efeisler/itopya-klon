@@ -10,3 +10,6 @@ dist
 !.env.example
 *.log
 .DS_Store
+
+# Kişisel hazırlık notları (repoya gitmez)
+docs/VIDEO-SENARYOSU.md
