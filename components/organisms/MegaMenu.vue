@@ -1,5 +1,6 @@
 <script setup lang="ts">
-// Organism: masaüstü kategori menüsü. Grup üzerine gelince alt kategoriler açılır.
+// Organism: masaüstü kategori menüsü. itopya'daki gibi grup başlığına tıklayınca alt kategoriler açılır;
+// aynı başlığa / dışarıya tıklayınca, ESC'ye basınca veya sayfa değişince kapanır.
 // Veriyi catalog store'dan alır; store SSR'da bir kez doldurulur.
 const catalog = useCatalogStore()
 await useAsyncData('catalog-menu', async () => {
@@ -8,18 +9,44 @@ await useAsyncData('catalog-menu', async () => {
 })
 
 const active = ref<string | null>(null)
+const root = ref<HTMLElement | null>(null)
 const route = useRoute()
 watch(() => route.fullPath, () => (active.value = null))
+
+function toggle(slug: string): void {
+  active.value = active.value === slug ? null : slug
+}
+
+function onDocumentClick(e: MouseEvent): void {
+  if (active.value && root.value && !root.value.contains(e.target as Node)) active.value = null
+}
+function onKeydown(e: KeyboardEvent): void {
+  if (e.key === 'Escape') active.value = null
+}
+onMounted(() => {
+  document.addEventListener('click', onDocumentClick)
+  document.addEventListener('keydown', onKeydown)
+})
+onBeforeUnmount(() => {
+  document.removeEventListener('click', onDocumentClick)
+  document.removeEventListener('keydown', onKeydown)
+})
 </script>
 
 <template>
-  <nav class="mm" aria-label="Kategoriler" @mouseleave="active = null">
+  <nav ref="root" class="mm" aria-label="Kategoriler">
     <div class="container mm__bar">
-      <div v-for="g in catalog.groups" :key="g.slug" class="mm__group" @mouseenter="active = g.slug">
-        <NuxtLink :to="`/kategori/${g.categories[0]?.slug ?? ''}`" class="mm__link" :class="{ 'mm__link--active': active === g.slug }">
+      <div v-for="g in catalog.groups" :key="g.slug" class="mm__group">
+        <button
+          type="button"
+          class="mm__link"
+          :class="{ 'mm__link--active': active === g.slug }"
+          :aria-expanded="active === g.slug"
+          @click="toggle(g.slug)"
+        >
           {{ g.name }}
-          <AtomsIcon name="chevron-down" :size="14" />
-        </NuxtLink>
+          <AtomsIcon name="chevron-down" :size="14" class="mm__chevron" />
+        </button>
         <div v-show="active === g.slug" class="mm__panel">
           <div class="container mm__panel-inner">
             <NuxtLink v-for="c in g.categories" :key="c.slug" :to="`/kategori/${c.slug}`" class="mm__cat">
@@ -52,7 +79,14 @@ watch(() => route.fullPath, () => (active.value = null))
   text-transform: uppercase;
   letter-spacing: 0.2px;
   white-space: nowrap;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
 }
+.mm__chevron { transition: transform 0.15s; }
+.mm__link--active .mm__chevron { transform: rotate(180deg); }
 .mm__link:hover, .mm__link--active { background: rgba(255, 255, 255, 0.08); color: var(--c-primary); }
 .mm__link--highlight { margin-left: auto; background: var(--c-primary); color: #fff; }
 .mm__link--highlight:hover { background: var(--c-primary-dark); color: #fff; }
