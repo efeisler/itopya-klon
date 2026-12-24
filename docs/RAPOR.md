@@ -1,6 +1,6 @@
 # Dönem Projesi Raporu: itopya.com Ön Yüz Klonu
 
-**Ders:** Web Programlama · **Öğrenci:** [Ad Soyad] · **Numara:** [Öğrenci no] · **Hedef site:** itopya.com
+**Ders:** Web Programlama · **Öğrenci:** Efe İşler · **Numara:** 230101054 · **Hedef site:** itopya.com
 **Yığın:** Nuxt 3, Vue 3, TypeScript (strict), Pinia, Express, Firebase Auth + Firestore, Atomic Design
 
 ## 1. Özet
