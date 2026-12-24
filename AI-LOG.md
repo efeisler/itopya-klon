@@ -81,3 +81,9 @@ Her kayıt: tarih · istem (özet) · çıktı · değerlendirme · elle yapıla
 - **Çıktı:** `docs/BILESEN-HARITASI.md`. Elle yazılmadı, `grep` ile koddan çıkarıldı.
 - **Değerlendirme:** İlk taramada `ProductCard`, `CartItem` gibi bileşenler "hiç kullanılmıyor" çıktı; çünkü tag'in hemen ardından satır sonu geliyordu ve regex bunu kaçırıyordu. Regex düzeltilip tekrar tarandı. README'de API parametreleri önce Türkçe yazılmıştı (`minFiyat`); kodla karşılaştırınca gerçek adların İngilizce olduğu (`minPrice`) görülüp düzeltildi.
 - **Ders:** Ajanın ürettiği dokümanı koda karşı doğrulamak gerekiyor.
+
+### 15. Firebase kurulumu ve uçtan uca test — 25.12.2026
+- **İstem:** Firebase projesini kur, `.env`'yi doldur, kuralları yükle, test kullanıcısı ve örnek sipariş oluştur.
+- **Çıktı:** Firebase CLI ile web uygulaması eklendi. Yapılandırma doğrudan `.env`'ye yazıldı; değerler ekrana basılmadı, ajan görmedi. `firestore.rules` yüklendi. Google hesabı girişi, kullanım koşulları onayı ve E-posta/Şifre sağlayıcısının açılması öğrenci tarafından konsolda elle yapıldı.
+- **Değerlendirme:** CLI ile proje oluşturma "Callers must accept Terms of Service" hatası verdi; ilk projede koşullar yalnızca konsoldan onaylanabiliyor. Playwright testinde (kayıt → sepet → adres → ödeme → sipariş → yorum → çıkış/giriş) üç sorun çıktı, üçü de uygulama hatası değildi: (1) `networkidle` beklemesi, Firebase açık bağlantı tuttuğu için hiç gerçekleşmedi; (2) katalog API'si bilgisayar uykuya geçince kapanmıştı; (3) betik sözleşme onay kutusunu işaretlemiyordu ve form doğrulaması siparişi doğru şekilde engelledi.
+- **Düzeltme:** Test betiği düzeltildi; tüm akışlar geçti, konsolda hata yok.

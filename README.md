@@ -70,7 +70,16 @@ NUXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=...
 NUXT_PUBLIC_FIREBASE_APP_ID=...
 ```
 
-`.env` depoya eklenmez (`.gitignore`); depoda yalnızca `.env.example` bulunur.
+`.env` depoya eklenmez (`.gitignore`); depoda yalnızca `.env.example` bulunur. Projenin kendi Firebase projesine bağlanmak için gereken `.env` değerleri öğretim üyesine teslimle birlikte ayrıca iletilir.
+
+### Test kullanıcısı ve örnek veri
+
+| | |
+|---|---|
+| E-posta | `test@itopyaklon.dev` |
+| Şifre | `Test1234` |
+
+Bu hesapta örnek bir sipariş, kayıtlı bir adres, Listelerim'de ürün ve bir ürün yorumu bulunur. Ödeme adımında test kartı olarak `4242 4242 4242 4242` (ileri bir tarih, herhangi 3 hane) kullanılabilir. Ödeme simülasyondur.
 
 ### Görseller
 
