@@ -1,4 +1,5 @@
 // API sözleşmesi: Express her yanıtı bu zarflarla döner.
+import type { Facet, ProductSummary } from './catalog'
 
 export interface ApiResponse<T> {
   success: true
@@ -60,3 +61,23 @@ export const SORT_LABELS: Record<SortOption, string> = {
   puan: 'Puana Göre Ürünler',
   yorum: 'Yoruma Göre Ürünler'
 }
+
+// ---- İstemci tarafı sorgu ve listeleme tipleri ----
+
+/** useApi'ye verilen sorgu parametreleri (undefined/null olanlar gönderilmez) */
+export type QueryValue = string | number | boolean | string[] | undefined | null
+export type ApiQuery = Record<string, QueryValue>
+
+/** Listeleme sayfalarındaki filtre durumu; URL sorgusuyla eşlenir (bkz. useListingFilters) */
+export interface ListingFilters {
+  page: number
+  sort: SortOption
+  brands: string[]
+  specs: Record<string, string[]>
+  minPrice?: number
+  maxPrice?: number
+  inStock: boolean
+}
+
+/** /search ve kategori listelemesinin yanıtı: sayfalı ürünler + filtre seçenekleri + fiyat aralığı */
+export type SearchResult = Paginated<ProductSummary> & { facets: Facet[]; priceRange: [number, number] }

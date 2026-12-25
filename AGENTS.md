@@ -38,6 +38,7 @@ Ajan her oturumda önce bu dosyayı okur.
 - `any` yazılmaz; bilinmeyen veri `unknown` olarak alınıp daraltılır.
 - API yanıtları `ApiResponse<T>` / `Paginated<T>` ile tiplenir. Express ve Nuxt aynı `types/` klasörünü kullanır.
 - Props `defineProps<{...}>()`, emits `defineEmits<{...}>()` ile tiplenir.
+- Paylaşılan tüm tipler `types/` klasöründe tanımlanır; composable, store ve bileşenler tip tanımlamaz, oradan içe aktarır. Tek istisna, bir sabitten türetilen tiplerdir: `IconName` (`atoms/Icon.vue` içindeki ikon listesinden) ve `BuilderStep` (`stores/builder.ts` içindeki `BUILDER_STEPS`'ten). Bunlar sabitle aynı yerde durur ki liste değişince tip kendiliğinden güncellensin.
 
 ## Render modları
 - SSR: ana sayfa, kategori, ürün, arama, marka, kampanya, OEM paketler.

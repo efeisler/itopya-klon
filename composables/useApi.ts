@@ -1,8 +1,5 @@
 // Express katalog API'sine tipli erişim. ApiResponse zarfını açar, hatayı Nuxt createError'a çevirir.
-import type { ApiError, ApiResponse } from '~/types'
-
-type QueryValue = string | number | boolean | string[] | undefined | null
-export type ApiQuery = Record<string, QueryValue>
+import type { ApiError, ApiQuery, ApiResponse } from '~/types'
 
 function isApiError(value: unknown): value is ApiError {
   return typeof value === 'object' && value !== null && (value as { success?: unknown }).success === false

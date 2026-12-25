@@ -2,7 +2,7 @@
 // Organism: filtre paneli (masaüstünde sol sütun, mobilde çekmece içinde aynı bileşen).
 // Seçili filtreler v-model ile sayfaya (URL sorgusuna) bağlanır.
 import type { Facet } from '~/types'
-import type { ListingFilters } from '~/composables/useProducts'
+import type { ListingFilters } from '~/types'
 
 const props = defineProps<{ facets: Facet[]; priceRange?: [number, number] }>()
 const filters = defineModel<ListingFilters>({ required: true })

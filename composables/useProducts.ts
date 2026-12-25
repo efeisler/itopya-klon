@@ -1,19 +1,6 @@
 // Katalog veri çekme composable'ları. useAsyncData sayesinde SSR'da sunucuda çekilir, istemciye payload ile taşınır.
 import type { Ref } from 'vue'
-import type { ApiQuery } from './useApi'
-import type { Facet, Paginated, Product, ProductSummary, SearchSuggestion, SortOption } from '~/types'
-
-export interface ListingFilters {
-  page: number
-  sort: SortOption
-  brands: string[]
-  specs: Record<string, string[]>
-  minPrice?: number
-  maxPrice?: number
-  inStock: boolean
-}
-
-export type SearchResult = Paginated<ProductSummary> & { facets: Facet[]; priceRange: [number, number] }
+import type { ApiQuery, ListingFilters, Paginated, Product, ProductSummary, SearchResult, SearchSuggestion } from '~/types'
 
 /** Filtre nesnesini API sorgusuna çevirir: specs → spec=Anahtar:Değer listesi */
 export function filtersToQuery(f: ListingFilters): ApiQuery {

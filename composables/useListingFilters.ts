@@ -1,9 +1,8 @@
 // Listeleme filtrelerini URL sorgusuyla eşler: ?page=2&sort=fiyat-artan&brand=msi,asus&spec=Soket:AM5&inStock=1
 // Böylece filtreli sayfa paylaşılabilir, geri tuşu çalışır ve SSR aynı sonucu üretir.
 import type { LocationQuery, LocationQueryRaw } from 'vue-router'
-import type { SortOption } from '~/types'
+import type { ListingFilters, SortOption } from '~/types'
 import { SORT_LABELS } from '~/types'
-import type { ListingFilters } from './useProducts'
 
 const first = (v: LocationQuery[string]): string | undefined => {
   const x = Array.isArray(v) ? v[0] : v
