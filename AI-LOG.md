@@ -31,7 +31,7 @@ Her kayıt: tarih · istem (özet) · çıktı · değerlendirme · elle yapıla
 
 ### 5. Express API tasarımı — 21.12.2026
 - **İstem:** En az 12 uç nokta; en az ikisinde filtre, sıralama ve sayfalama olsun.
-- **Çıktı:** 21 GET uç noktası, ortak `{ success, data, meta }` zarfı, `HttpError` ile 400/404 yanıtları.
+- **Çıktı:** 19 GET uç noktası (18 katalog + `/api/health`), ortak `{ success, data, meta }` zarfı, `HttpError` ile 400/404 yanıtları.
 - **Değerlendirme:** Tüm uç noktalar curl ile denendi (geçersiz `sort` → 400, olmayan slug → 404). Sorgu ayrıştırma `lib/query.ts`'te toplandı; `/products` ve `/search` aynı motoru kullanıyor.
 
 ### 6. Atomic Design sınırları — 21.12.2026

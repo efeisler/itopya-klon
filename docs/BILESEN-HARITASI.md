@@ -7,7 +7,7 @@ Kısaltmalar: `L:` → layout, diğerleri `pages/` altındaki sayfa ya da bir ü
 ## 1. Katmanlar (Atomic Design)
 
 ```
-atoms (18)  →  molecules (24)  →  organisms (21)  →  layouts (4)  →  pages (31 dosya)
+atoms (18)  →  molecules (24)  →  organisms (21)  →  layouts (4)  →  pages (30 dosya)
  Button          ProductCard         ProductListing      default         kategori/[slug]
  Price           CartItem            MiniCartDrawer      checkout        odeme
  Icon            FormField           AddressModal        account         hesabim/*

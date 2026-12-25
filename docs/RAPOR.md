@@ -5,7 +5,7 @@
 
 ## 1. Özet
 
-itopya.com'un ön yüzünü 31 sayfa dosyası, 4 layout, 18 atom, 24 molekül, 21 organizma, 7 Pinia store, 10 composable ve 3 middleware ile yeniden geliştirdim. Katalog verisi kendi yazdığım 21 uç noktalı Express API'den gelir (107 ürün, 15 kategori, 16 marka). Kullanıcıya özel veri ise 6 Firestore koleksiyonunda tutulur. Render modları:
+itopya.com'un ön yüzünü 30 sayfa dosyası, 4 layout, 18 atom, 24 molekül, 21 organizma, 7 Pinia store, 10 composable ve 3 middleware ile yeniden geliştirdim. Katalog verisi kendi yazdığım 19 uç noktalı Express API'den gelir (107 ürün, 15 kategori, 16 marka). Kullanıcıya özel veri ise 6 Firestore koleksiyonunda tutulur. Render modları:
 - **SSR (8 sayfa):** katalog sayfaları
 - **SSG (7 sayfa):** bilgilendirme sayfaları
 - **CSR:** sepet, ödeme, giriş ve hesap sayfaları
@@ -28,7 +28,7 @@ itopya.com'un ön yüzünü 31 sayfa dosyası, 4 layout, 18 atom, 24 molekül, 2
 
 ## 3. Yapay zekanın katkısı
 
-Claude Code'u (VS Code eklentisi) proje boyunca kullandım. Kuralları AGENTS.md'de tanımladım, önemli adımları AI-LOG.md'de 14 kayıt olarak belgeledim. En çok şu konularda hız kazandırdı:
+Claude Code'u (VS Code eklentisi) proje boyunca kullandım. Kuralları AGENTS.md'de tanımladım, önemli adımları AI-LOG.md'de 15 kayıt olarak belgeledim. En çok şu konularda hız kazandırdı:
 
 - **İskelet ve tekrar eden kod:** Tipler, atom ve molekül bileşenleri, form doğrulama kuralları ve Express uç noktaları.
 - **Örnek veri:** Tohumlu rastgele üreticiyle her çalıştırmada aynı 107 ürünü üreten bir betik. Ürün özellikleri (soket, DDR, watt) Kendin Topla uyumluluk kontrolüyle tutarlı.

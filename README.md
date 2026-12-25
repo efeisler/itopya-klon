@@ -20,7 +20,7 @@ Bu sayede SSR, SSG ve CSR ayrımı, karmaşık Pinia state'i ve dinamik rotalar 
 |---|---|
 | Çatı | Nuxt 3.21, Vue 3 (`<script setup lang="ts">`), TypeScript strict (`any` yok) |
 | State | Pinia 3 (setup store), 7 store |
-| API | Express 5 + JSON dosyaları (`server-api/`), 21 GET uç noktası |
+| API | Express 5 + JSON dosyaları (`server-api/`), 19 GET uç noktası (18 katalog + sağlık kontrolü) |
 | Kimlik / veritabanı | Firebase Authentication + Cloud Firestore (6 koleksiyon) |
 | Mimari | Atomic Design: 18 atom, 24 molekül, 21 organizma, 4 layout |
 
@@ -145,7 +145,7 @@ Hydration güvenliği için alınan önlemler:
 ├─ composables/               10 (useApi, useProducts, useFormValidation…)
 ├─ layouts/                   default, checkout, account, auth
 ├─ middleware/                auth, guest, cart-not-empty
-├─ pages/                     31 dosya
+├─ pages/                     30 dosya
 ├─ plugins/                   firebase.client, session.client
 ├─ stores/                    ui, catalog, auth, cart, favorites, checkout, builder
 ├─ types/                     catalog, api, user, ui (43 tip)
