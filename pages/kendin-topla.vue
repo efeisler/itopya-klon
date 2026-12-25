@@ -35,7 +35,12 @@ function addAllToCart(): void {
   ui.openDrawer('mini-cart')
 }
 
-useSeoMeta({ title: 'Kendin Topla — PC Toplama Sihirbazı', description: 'Parçaları uyumluluk kontrolüyle seçerek kendi bilgisayarını topla.' })
+useSeoMeta({
+  title: 'Kendin Topla — PC Toplama Sihirbazı',
+  description: 'Parçaları uyumluluk kontrolüyle seçerek kendi bilgisayarını topla.',
+  ogTitle: 'Kendin Topla — PC Toplama Sihirbazı | itopya klon',
+  ogDescription: 'İşlemci, anakart, RAM ve diğer parçaları uyumluluk kontrolüyle seçerek kendi bilgisayarını topla.'
+})
 </script>
 
 <template>

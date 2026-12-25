@@ -1,6 +1,12 @@
 <script setup lang="ts">
 // Sayfa: Sepet (CSR). Sepet store'u localStorage/Firestore'dan gelir; SEO gerekmez.
-useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
+useSeoMeta({
+  title: 'Sepetim',
+  description: 'Sepetinizdeki ürünleri görüntüleyin, adetleri değiştirin ve ödemeye geçin.',
+  ogTitle: 'Sepetim | itopya klon',
+  ogDescription: 'Sepetinizdeki ürünler.',
+  robots: 'noindex'
+})
 
 const cart = useCartStore()
 const { isLoggedIn, requireLogin } = useAuth()

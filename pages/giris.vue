@@ -1,7 +1,13 @@
 <script setup lang="ts">
 // Sayfa: Giriş (CSR, auth layout, guest middleware). Başarılı girişte ?redirect= adresine döner.
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Giriş Yap', robots: 'noindex' })
+useSeoMeta({
+  title: 'Giriş Yap',
+  description: 'itopya klon hesabınıza giriş yapın; siparişlerinizi, adreslerinizi ve listelerinizi yönetin.',
+  ogTitle: 'Giriş Yap | itopya klon',
+  ogDescription: 'itopya klon hesabınıza giriş yapın.',
+  robots: 'noindex'
+})
 
 const route = useRoute()
 function onSuccess(): void {

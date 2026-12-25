@@ -1,7 +1,13 @@
 <script setup lang="ts">
 // Sayfa: Kayıt (CSR, auth layout, guest middleware). Firebase Auth + Firestore users belgesi.
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Üye Ol', robots: 'noindex' })
+useSeoMeta({
+  title: 'Üye Ol',
+  description: 'itopya klon üyeliği oluşturun; siparişlerinizi takip edin, ürünleri listenize ekleyin.',
+  ogTitle: 'Üye Ol | itopya klon',
+  ogDescription: 'Ücretsiz itopya klon üyeliği oluşturun.',
+  robots: 'noindex'
+})
 
 const auth = useAuthStore()
 const toast = useToast()

@@ -1,7 +1,13 @@
 <script setup lang="ts">
 // Sayfa: Şifre sıfırlama (CSR). Firebase sendPasswordResetEmail ile e-posta gönderir.
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Şifremi Unuttum', robots: 'noindex' })
+useSeoMeta({
+  title: 'Şifremi Unuttum',
+  description: 'Şifrenizi mi unuttunuz? E-posta adresinize şifre sıfırlama bağlantısı gönderelim.',
+  ogTitle: 'Şifremi Unuttum | itopya klon',
+  ogDescription: 'Şifre sıfırlama bağlantısı alın.',
+  robots: 'noindex'
+})
 
 const auth = useAuthStore()
 const values = reactive({ email: '' })
