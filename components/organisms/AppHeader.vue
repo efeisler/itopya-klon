@@ -25,7 +25,26 @@ function onSelect(s: SearchSuggestion): void {
   void navigateTo(s.link)
 }
 
+// Hesap menüsü mega menü gibi tıklayınca açılır; dışarıya tıklayınca, ESC'ye basınca veya sayfa değişince kapanır.
 const accountOpen = ref(false)
+const accountRoot = ref<HTMLElement | null>(null)
+watch(() => route.fullPath, () => (accountOpen.value = false))
+
+function onDocumentClick(e: MouseEvent): void {
+  if (accountOpen.value && accountRoot.value && !accountRoot.value.contains(e.target as Node)) accountOpen.value = false
+}
+function onKeydown(e: KeyboardEvent): void {
+  if (e.key === 'Escape') accountOpen.value = false
+}
+onMounted(() => {
+  document.addEventListener('click', onDocumentClick)
+  document.addEventListener('keydown', onKeydown)
+})
+onBeforeUnmount(() => {
+  document.removeEventListener('click', onDocumentClick)
+  document.removeEventListener('keydown', onKeydown)
+})
+
 const topLinks = [
   { label: 'OEM Paketler', to: '/oem-paketler' },
   { label: 'Kendin Topla', to: '/kendin-topla' },
@@ -64,7 +83,7 @@ const accountLinks = [
           <MoleculesSearchBar v-model="query" :suggestions="suggestions" :loading="loading" @submit="onSearch" @select="onSelect" />
         </div>
         <div class="hdr__actions">
-          <div class="hdr__account" @mouseenter="accountOpen = true" @mouseleave="accountOpen = false">
+          <div ref="accountRoot" class="hdr__account">
             <ClientOnly>
               <NuxtLink v-if="!isLoggedIn" to="/giris" class="hdr__action">
                 <AtomsIcon name="user" :size="22" />
@@ -143,6 +162,7 @@ const accountLinks = [
   position: absolute;
   top: 100%;
   right: 0;
+  z-index: 60; /* altındaki mega menü çubuğunun üstünde kalsın */
   min-width: 210px;
   padding: 8px 0;
   background: #fff;
