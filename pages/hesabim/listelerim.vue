@@ -4,7 +4,7 @@ useSeoMeta({ title: 'Listelerim', robots: 'noindex' })
 
 const favorites = useFavoritesStore()
 const ids = computed(() => favorites.items.map((i) => i.productId))
-const { data: products, status } = useProductsByIds(ids)
+const { data: products, status, refresh } = useProductsByIds(ids)
 
 // Listeden çıkarılan ürün API'den yeniden çekilmeden ızgaradan da düşsün
 const visible = computed(() => (products.value ?? []).filter((p) => favorites.has(p.id)))
@@ -13,7 +13,11 @@ const visible = computed(() => (products.value ?? []).filter((p) => favorites.ha
 <template>
   <div class="acc-page">
     <h1 class="acc-title">Listelerim <small v-if="favorites.count">({{ favorites.count }} ürün)</small></h1>
-    <OrganismsProductGrid v-if="favorites.loading || status === 'pending' || visible.length" :products="visible" :loading="favorites.loading || status === 'pending'" :columns="3" />
+    <div v-if="status === 'error'" class="acc-card">
+      <MoleculesEmptyState icon="alert" tone="error" title="Listeniz yüklenemedi" text="Ürün bilgilerine şu an ulaşılamıyor. Lütfen tekrar deneyin." />
+      <div class="retry"><AtomsButton variant="outline" @click="refresh()">Tekrar Dene</AtomsButton></div>
+    </div>
+    <OrganismsProductGrid v-else-if="favorites.loading || status === 'pending' || visible.length" :products="visible" :loading="favorites.loading || status === 'pending'" :columns="3" />
     <MoleculesEmptyState
       v-else
       icon="heart"
@@ -27,4 +31,5 @@ const visible = computed(() => (products.value ?? []).filter((p) => favorites.ha
 
 <style scoped>
 .acc-title small { font-size: 14px; font-weight: 400; color: var(--c-muted); }
+.retry { display: flex; justify-content: center; padding-bottom: 24px; }
 </style>
